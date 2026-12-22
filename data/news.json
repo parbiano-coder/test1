@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T14:13:34.663Z",
+  "updatedAt": "2026-12-22T00:02:24.212Z",
   "categories": [
     "IT 서비스",
     "디지털 금융"
@@ -102,6 +102,368 @@
   ],
   "articles": [
     {
+      "company": "토스",
+      "category": "디지털 금융",
+      "title": "토스인컴, 소상공인 정책지원 협력",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1PMG5VeWxUZzhXNTNxOFlJWndOSURicHJsWFVSUFRSQTlvM21TLTMtdWl5QTR3RXdqd1d6ak1nbUdqQW1PTXY2VDh3M1djZkVfd21RVjZVajUtdDUx?oc=5",
+      "source": "뉴스핌",
+      "pubDate": "Mon, 21 Dec 2026 23:58:00 GMT",
+      "keywords": [
+        "파트너십·제휴",
+        "규제·정책"
+      ]
+    },
+    {
+      "company": "네이버클라우드",
+      "category": "IT 서비스",
+      "title": "LS사우타, 네이버클라우드와 AI 냉각 기술검증 완료…'각 세종' 적용 예정",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqcjdZYloxbmh5M0UydWQtZ3U4Rjk5eDY4NVRaZUFoS01sZmpDUDR5WURQTmQwaE9udXpRX1B0RTRJa2luZ1N3WklVWndhS25kNzRaZ3pCdy1SVnY4S2d3ZWhCd3k3dk0?oc=5",
+      "source": "팍스경제TV",
+      "pubDate": "Mon, 21 Dec 2026 23:57:33 GMT",
+      "keywords": [
+        "AI",
+        "클라우드"
+      ]
+    },
+    {
+      "company": "더존비즈온",
+      "category": "IT 서비스",
+      "title": "제주은행, 더존비즈온과 ‘미래내일 일경험’ 성과공유회 개최...청년들 금융 현장 실무 경험 기회",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Yd2FzV2NnU3VyaU9KMzMzVVZIM1FQYll1WC1HMjBTVUgwQXd3bXR3WUl2b0FxOVZJaTBkTVYyYVB2eEZUM0RJM05hNHZiWW1CYk96VmdKR2s4b1dHR3RtcmdoSHpDdjlsMXZURg?oc=5",
+      "source": "세정일보",
+      "pubDate": "Mon, 21 Dec 2026 23:57:13 GMT",
+      "keywords": []
+    },
+    {
+      "company": "KT",
+      "category": "IT 서비스",
+      "title": "CAST AI, KT와 전략적 파트너십 체결…AI 플랫폼 연계 및 AX 협력 모색",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5IcDJRb1N6THVTaUQtb05BRVJZb01EbUoyREpPTnk4a1R5eldmNkdWQ3Y1N1ZoVkdkN091NXNuX3k1TGM1TG9ORVZ1S0J5OE5fTXd5dmVvc2tWRzlBNW1LV0h3?oc=5",
+      "source": "디지털데일리",
+      "pubDate": "Mon, 21 Dec 2026 23:53:09 GMT",
+      "keywords": [
+        "AI",
+        "파트너십·제휴"
+      ]
+    },
+    {
+      "company": "카카오페이",
+      "category": "디지털 금융",
+      "title": "NH투자증권, 신설 AX본부장에 카카오페이증권 출신 이형주 상무 영입",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1Vdkc4d05wcm5iQXNpQnNmdVZMTHlEZThxY1pqdy1xMHhDODFJX2Y4c1d1M2h1NlBjZ1QyLXhsLXdxdXN2VUw1azZva3NUTnNjbjJhNw?oc=5",
+      "source": "이투데이",
+      "pubDate": "Mon, 21 Dec 2026 23:52:00 GMT",
+      "keywords": [
+        "투자·인수",
+        "결제·페이"
+      ]
+    },
+    {
+      "company": "네이버클라우드",
+      "category": "IT 서비스",
+      "title": "LS사우타·네이버클라우드, 데이터센터 냉각운전 AI 최적화 검증",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE50RnFBNTZTQV9hMnRGamdpdnBFeVpyQU1DTmZ2c3ZvX3VSQ2FXZ0Fab0FGVUM4TG1EZi1laWQwc3F6OVhvdjRlZmM5V0FKbS10Q2Z5bEFqUUtfOFFqUHFv?oc=5",
+      "source": "헬로티",
+      "pubDate": "Mon, 21 Dec 2026 23:50:00 GMT",
+      "keywords": [
+        "AI",
+        "클라우드",
+        "데이터센터"
+      ]
+    },
+    {
+      "company": "카카오",
+      "category": "IT 서비스",
+      "title": "카카오 AI 비서 '하츠' 사전 신청 접수…29일 시범 서비스",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9odWNhMmZCSi1qd09lOGctNmc3UnFkVnVuVG1pc1YtVzhZeTd0dDhHQ3lRVTRuWGdkTDNXcExJVjNLenVtY2Vwb0lzcjNhd1c5bWJ4LXhTdy1iOFRGX1BDNA?oc=5",
+      "source": "뉴시스",
+      "pubDate": "Mon, 21 Dec 2026 23:47:10 GMT",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "company": "네이버클라우드",
+      "category": "IT 서비스",
+      "title": "LS사우타·네이버클라우드, AI 데이터센터 냉각 최적화 기술검증",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1BOWNmY1A3ekh4eXkxdzhkZHpnbGhoRnh3dW1QbEVKMGkwTUdRWDBMSy1iSFAxSWhyYWVud3E5YmZ2dklqUnAtaThEanVCdmhqdUJ1TVVJS2h5eGJFZXpKMg?oc=5",
+      "source": "아시아경제",
+      "pubDate": "Mon, 21 Dec 2026 23:45:12 GMT",
+      "keywords": [
+        "AI",
+        "클라우드",
+        "데이터센터"
+      ]
+    },
+    {
+      "company": "네이버클라우드",
+      "category": "IT 서비스",
+      "title": "LS사우타, 네이버 데이터센터에 AI 냉각 최적화 기술 적용",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5aQ05ySnYzWWVlMWtSQm5sOVhMYnB6NjkyVngwZkluSklMZVJ6U2p3ZzRQTlhrOW1DcW9KU3NWSDlOenpzQ1Rpd251VEVOVHpSRGFFaURB?oc=5",
+      "source": "지디넷코리아",
+      "pubDate": "Mon, 21 Dec 2026 23:44:23 GMT",
+      "keywords": [
+        "AI",
+        "데이터센터"
+      ]
+    },
+    {
+      "company": "토스",
+      "category": "디지털 금융",
+      "title": "소상공인 25만원 경영안정바우처…토스 앱 신청 연계 추진",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0yb09PalpwN0luZWg3WnIzS2lSa094ZmlFN1Z0T1JkclZTQjZ3b2FMRzJ5Z1JESDhKTWVPYjJ4WlJaRFRMMEdvVFF5YU5DUVNHSGNpRlBpQURmcmVMaUJuVzh5dXI?oc=5",
+      "source": "매일일보",
+      "pubDate": "Mon, 21 Dec 2026 23:42:20 GMT",
+      "keywords": []
+    },
+    {
+      "company": "네이버클라우드",
+      "category": "IT 서비스",
+      "title": "LS사우타·네이버클라우드, AI로 데이터센터 냉각 효율 높인다",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFByTlFMVWozWHpfQjYxUmEyMkRYSXEyeDZRcUtSd2FJMGc1N1IyV2Z5bWFDd2k1RW1TSFpjLU1GWlExSUJacnJycXU0cUt3QlE2Wk5tNQ?oc=5",
+      "source": "이투데이",
+      "pubDate": "Mon, 21 Dec 2026 23:35:00 GMT",
+      "keywords": [
+        "AI",
+        "클라우드",
+        "데이터센터"
+      ]
+    },
+    {
+      "company": "토스",
+      "category": "디지털 금융",
+      "title": "소상공인 25만원 바우처 토스로 신청…소진공·토스인컴 맞손",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBHOXQ3NURFU0hueVV6X29hdzFiVTdnOERtV19aRW84eUUtWGd6ZzlEcEVrTk1DNUl0d3J1MFk1R1NoOThzVVBQMWFZU05TWTlQRlpRVDBIdmw1allTcjFFOXBjOUc?oc=5",
+      "source": "서울경제TV",
+      "pubDate": "Mon, 21 Dec 2026 23:31:10 GMT",
+      "keywords": []
+    },
+    {
+      "company": "네이버클라우드",
+      "category": "IT 서비스",
+      "title": "LS사우타, 네이버클라우드와 데이터센터 냉각 효율 높인다",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQS1N5VmM0Y001TWh1b0dlR0x2MjZnMWZZQTlPU3JubGhTel9Kc1lpU2pJaG1xS3g2R21IMnFxSXQ2NFgxSnc2eFNRdWk3NGtxYURlcXFWbVUzU3ZXTEx0TVZNLVRwaXJqRlMzUTE4WXdiQWROckFGWHZxbkhhNnYzSnZMcw?oc=5",
+      "source": "글로벌이코노믹",
+      "pubDate": "Mon, 21 Dec 2026 23:30:39 GMT",
+      "keywords": [
+        "클라우드",
+        "데이터센터"
+      ]
+    },
+    {
+      "company": "네이버클라우드",
+      "category": "IT 서비스",
+      "title": "LS사우타·네이버클라우드, AI로 데이터센터 냉각설비 운전 최적화",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1PRkVqQmlvcnFUS3FBaVNtdlRPNXFLRUlVSXI0aU9WXy1TSUd4S3dKdk9WeUt3elE5RmI3am5SRVI0cW5ZNXBERzlWRmVORWJwdTkxWUpZY2FxTmVpNW16Tnp6bDRIckNqYmZJVnJ4VzVHQlk?oc=5",
+      "source": "마켓인",
+      "pubDate": "Mon, 21 Dec 2026 23:30:09 GMT",
+      "keywords": [
+        "AI",
+        "클라우드",
+        "데이터센터"
+      ]
+    },
+    {
+      "company": "네이버클라우드",
+      "category": "IT 서비스",
+      "title": "LS사우타, 네이버클라우드와 데이터센터 운영 고도화 기술검증",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9UUlkwWFpRejlDcS00STZJd2tzVzNleFd2aDJoT3ZicXBKdzhIemlOTmtTd3JYSzFrOWZoZGFNSmxtTUhaUTNfRTM5WFVoMFJQZjM2WDVlR1llVWfSAWBBVV95cUxNYzNZUURxdDBrcVFjUDhBSmtHMnBCSTNRWGZGd1pHb0d0UFJ1M1pISk0takR3UHRjM0RSVURCcjBOdGRJWVZWOWFKellzSjdqcU5iTmlHU05KSGlzUWJXaE0?oc=5",
+      "source": "연합뉴스",
+      "pubDate": "Mon, 21 Dec 2026 23:25:04 GMT",
+      "keywords": [
+        "클라우드",
+        "데이터센터"
+      ]
+    },
+    {
+      "company": "네이버클라우드",
+      "category": "IT 서비스",
+      "title": "LS사우타, 네이버클라우드와 데이터센터 운영 고도화 기술검증",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE94Rl9WWWRfNUhVRV9fbWhGSXFKR2F5VGxSVkJhTDl3V0lSbGRUamlRb3hFWi1TeHdFWVdfWUVLUE40OWNpenQwMlhWam5VOThVRkE?oc=5",
+      "source": "매일경제 마켓",
+      "pubDate": "Mon, 21 Dec 2026 23:25:04 GMT",
+      "keywords": [
+        "클라우드",
+        "데이터센터"
+      ]
+    },
+    {
+      "company": "네이버클라우드",
+      "category": "IT 서비스",
+      "title": "LS사우타, 네이버클라우드와 데이터센터 운영 고도화 기술검증 완료",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBSX3RqSDZKcUdEcnZMclcxM3RtQ0xQQlR0dkxabWFPaXM4X0Y3NThuMUJSbmppdzJtVmlISG9qRE5ySU5pSUZoRnpZYUlZNk00R2M0MjFWcTFiZ9IBWEFVX3lxTE1YenY0WmFmdktxUGRVbjBXSFlSZkQ4dU9BU0NEdmJ0TWpWX3pmQ0ktQ1FSVEFER3ppT2taTUdXTGZlTFRXR3BkanBHR0FOU1E2RHVybzRtRGc?oc=5",
+      "source": "아주경제",
+      "pubDate": "Mon, 21 Dec 2026 23:25:03 GMT",
+      "keywords": [
+        "클라우드",
+        "데이터센터"
+      ]
+    },
+    {
+      "company": "토스",
+      "category": "디지털 금융",
+      "title": "토스인컴, 소진공과 업무협약…토스앱에서 지원사업 신청하세요",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZGIxNURhVWYtVXl5SmRPZW9aTzBHejZCLUhBVk1VTzBJamNZSTc4UnptT1RlNWlkU25FdzNkdnR4Q2FCVHhHNVBWV1VoZWY3VEtoTzJ5bUlGV2hhMklER2VFLXpubVk0cDFfZldNcEtISExHNXkxYmp4LXVvMEtWQw?oc=5",
+      "source": "이데일리",
+      "pubDate": "Mon, 21 Dec 2026 23:24:52 GMT",
+      "keywords": [
+        "파트너십·제휴"
+      ]
+    },
+    {
+      "company": "네이버클라우드",
+      "category": "IT 서비스",
+      "title": "LS사우타, AI로 데이터센터 냉각 효율 높인다… 네이버클라우드 ‘각 세종’에 실증 기술 적용",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1vYTl4X1lobWcwZDJXa2dQNEV3VlVnNFpraS1seVhUMEtzN3JTTHFLeUZ6aXRtSlZfTDg3MmFsQS1jV2dtaWN1dUUwbTNJX2xlOC1WRHlrVnRlelJTNmEzWjJwb0ZxSV9USDlQN04yYWpZUQ?oc=5",
+      "source": "에너지데일리",
+      "pubDate": "Mon, 21 Dec 2026 23:18:01 GMT",
+      "keywords": [
+        "AI",
+        "클라우드",
+        "데이터센터"
+      ]
+    },
+    {
+      "company": "코인원",
+      "category": "디지털 금융",
+      "title": "[아침코인] 12월 22일 HOME(디파이앱) 122%↑ KAT(카타나) 24%↑ 등",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1CRjlieXBKWXVxZHpCelpCU0haalF1OHpGRFhjWU1XblliQ2lFd1JPWGY2UkZUT0g0bmZveFlXdV9HdVpZb2dNUzNrWHlfM2N4aDhSallKd0dwaHhVRkN4SDZNUXVma0dHeHhxeW15aUhYZw?oc=5",
+      "source": "디지털애셋",
+      "pubDate": "Mon, 21 Dec 2026 23:15:00 GMT",
+      "keywords": [
+        "디지털자산"
+      ]
+    },
+    {
+      "company": "토스",
+      "category": "디지털 금융",
+      "title": "소진공, 토스인컴과 소상공인 맞춤형 지원 확대",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9UXzdLazZuRVJWa05GYjlzZjQ3Skx0bjRMLURMS2IzZkVTNlcxcURZZXZnODJhajFqTnhxS09RTGY0bHcyb0ZCOUIwUTBPY3dIcjBQVUFnNEJ1TWlCVlpMXw?oc=5",
+      "source": "메트로신문",
+      "pubDate": "Mon, 21 Dec 2026 23:12:50 GMT",
+      "keywords": []
+    },
+    {
+      "company": "카카오",
+      "category": "IT 서비스",
+      "title": "카카오게임즈, 자회사 신작 '갓 세이브 버밍엄' 퍼블리싱 해지",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LckNjQ0E2LXpKaWV5TzBzcnJxUzlwU3FReGUxX2JxVzFtSmtRVzduZHB5djNNNEVUWVVob2c2REpEVnNCY0xkSWFwdjhCNWQtNEd2ZklYcUJvVmvSAWBBVV95cUxQQ1MxYkhFQjZSLWYtM2F0RHNKRlYwNldEVWJYVHFLNF9aQ1Q3d0VmWnJkbFlzbFZqUzgtOEYzenA0MXpBNnplVFQtd0JwY0E4OVdsUjZ3ZEsyQVBIVHZhZ3I?oc=5",
+      "source": "연합뉴스",
+      "pubDate": "Mon, 21 Dec 2026 23:00:00 GMT",
+      "keywords": [
+        "게임"
+      ]
+    },
+    {
+      "company": "코인원",
+      "category": "디지털 금융",
+      "title": "[비트코인·리플 시세] 6105만원·1022원 동반 하락…이더리움 4.06%↓",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1wbUJCX292QXJMeWlVS2dpOUxJMDNpTERHdmdWeUdmNjdZN1VXRjZaT2Zwck5hU0ptbjJHdjR5NTlXbkVXQndxaGdWbVNUUW40LVQ5VTIzSlZyTjZPbWFVN3hBaDBWUkdlUTV3SUVJQl9XZw?oc=5",
+      "source": "톱스타뉴스",
+      "pubDate": "Mon, 21 Dec 2026 22:02:43 GMT",
+      "keywords": [
+        "디지털자산"
+      ]
+    },
+    {
+      "company": "카카오페이",
+      "category": "디지털 금융",
+      "title": "카카오·네이버페이, 에이전트 AI 결제 시장서도 치열한 주도권 경쟁...외부 제휴도 확대",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1yR2psdzNWUDR2c2l3dG9qUERnUVVpZ0ZaOWMtTmQxOGxjbjN2SWM5eGNtNUo4UUh4TFcxd0VzLTRWVFVUWGY3dE9VZTJFRUJWQTJ2UmpSbHdxaE9TOXFsSDV2M2NpSHZfWXBuakd2SHM5YWM?oc=5",
+      "source": "소비자가 만드는 신문",
+      "pubDate": "Mon, 21 Dec 2026 21:10:00 GMT",
+      "keywords": [
+        "AI",
+        "파트너십·제휴",
+        "결제·페이"
+      ]
+    },
+    {
+      "company": "네이버",
+      "category": "IT 서비스",
+      "title": "\"새벽배송 포기 못해\" 쿠팡 고집했는데…네이버 칼 빼들었다",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5WUm8yaXhUd0NLLS1oNDFTc3dwOGZZNzlXV1kyejRHc1IycUVtVmpqU2ZVOWkzT0w3WjlSMU5OSW51a2xEVWhtS1UzdEVlcTJXcUNJSGpoQnNGQQ?oc=5",
+      "source": "한국경제",
+      "pubDate": "Mon, 21 Dec 2026 21:00:08 GMT",
+      "keywords": []
+    },
+    {
+      "company": "네이버",
+      "category": "IT 서비스",
+      "title": "[2026 결산] 악재 겹친 쿠팡·추격하는 네이버…이커머스 격변의 해",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5UZXUzc0J1OC1RWHhvWS1zQUFPdDhBMlI0N2U3TEtrNVNpZlY0OG44QkZLVFp0Njh3RzhUOGJyUG13NTRjaXBYTnc3V0NEOUY5TXZ0eS1aSDBKa1JaV0drWXF6Z1NsYTFtdlZv0gFvQVVfeXFMTmowYTMtS0dRTi02eWVXdklpR3BLeHMyd1M2djM3QUs4SUhpNzREajBhZnYyUzhBS0Q4ZWp0Vk5hTHVodEhSeXBzeG5lQnl6RDYtSFl6Wlh4TlFTcVhVMDRGeFB6VVUtTldOdDY1MDlB?oc=5",
+      "source": "한국아이닷컴",
+      "pubDate": "Mon, 21 Dec 2026 21:00:00 GMT",
+      "keywords": []
+    },
+    {
+      "company": "카카오",
+      "category": "IT 서비스",
+      "title": "결손금 해소 눈앞 카카오모빌리티…TPG, 배당으로 출구 찾나",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBlajJTVjVLcXFWRGRyQzhGYlRNc2lZYWJIMHpOSktzaWRVbS03NlEtTjZYbXhiNXY5cUN5VXFEQnduYkQwZG1wbmNhQVI2UXozdUVjdw?oc=5",
+      "source": "이투데이",
+      "pubDate": "Mon, 21 Dec 2026 20:00:00 GMT",
+      "keywords": []
+    },
+    {
+      "company": "빗썸코리아",
+      "category": "디지털 금융",
+      "title": "[금주의 빗썸 투자자 픽] 디파이앱 137% 상승",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5yLTFSSlIzWDFZVVN5dmpWZlQzNWZFbXBKTFNmVW5LODlLcjE4OEJVUUk0RUUtRFZVZWVXYUYwT0c0eHpoZnpjdzhSeXNfWVdsRUhNUXNBbW42eXg4dndBTE1EUVE1RVNkSmpRUw?oc=5",
+      "source": "경향게임스",
+      "pubDate": "Mon, 21 Dec 2026 19:48:52 GMT",
+      "keywords": [
+        "투자·인수"
+      ]
+    },
+    {
+      "company": "카카오페이",
+      "category": "디지털 금융",
+      "title": "‘서학개미 증권사’의 변신…카카오페이증권, 1년 새 거래대금 6.5배",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5reEo4WkZRRWdtY0hKU25vRDZ1amIyTHl1Y3NDT1MwT3ZVdXpjekd2RjBiSXJYQmU4QnBmSWlldGEwQU1YTldQT1BQcXVjbTFPRVZIcUJnc3dwaDFfVkE?oc=5",
+      "source": "뉴스투데이",
+      "pubDate": "Mon, 21 Dec 2026 19:45:31 GMT",
+      "keywords": [
+        "결제·페이"
+      ]
+    },
+    {
+      "company": "카카오",
+      "category": "IT 서비스",
+      "title": "AI 비서 똑똑해질수록 광고 매출 ‘뚝’… 네이버·카카오의 딜레마",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQM1Bjd0tWMVBpSXpuRW1iYmZHeWgzYlFvTnVKS1AwQW1OX1BvRC1oWTlJTEJmcDRGLUlpYldGaFRQdnUyalZNbFVHSm9vWXdXdzI5dDhCZU9PZTVIdU1QbXg4d3A4azdTTTlFcXpKWGpGRHF3Z1lmRW5IcExtY1oyUVBSdw?oc=5",
+      "source": "조선일보",
+      "pubDate": "Mon, 21 Dec 2026 19:43:01 GMT",
+      "keywords": [
+        "AI",
+        "실적"
+      ]
+    },
+    {
+      "company": "더존비즈온",
+      "category": "IT 서비스",
+      "title": "이민정책연구원, 더존 비즈박스 알파 공격에 개인정보 유출 가능성",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE44M2ozZE96UFlXblh4bXN4S3QxUWhMT2tyaXlzeThPZDZESzVQSjdJa1dvVXVncnFrRHlXNWE0cE1oN3FrbUhUUl9ubjlfeGlkUy1fUm9rbjM3YWlLWWdQM080SkdIRU9UcDlB?oc=5",
+      "source": "내외경제TV",
+      "pubDate": "Mon, 21 Dec 2026 16:49:46 GMT",
+      "keywords": [
+        "보안·해킹",
+        "규제·정책"
+      ]
+    },
+    {
+      "company": "더존비즈온",
+      "category": "IT 서비스",
+      "title": "이민정책연구원, 더존비즈온 구형 그룹웨어 해킹으로 정보 유출 가능성 안내",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5GVEU2VHF3cGdPZ3BFOWxhcjEwWWdjNUN6RmVueF9wNUhvQWJsU0V6c04wb2JEX2w5cTl4ZnhRSll2bWtqUjM2MDlWLXRUVXFNd1BlTnRUTzI0SFEwMnFnZzI0VWNyd1I2OTE40gFvQVVfeXFMTkoyUWl4Z21lU2ptN3QzWGtWelBCUTFlWXpJU24wbnpYQi1weUh4RmxlT25YbHRVV2Y1d0dqd1R1eTJMRFczRDlrb3FfY21tUXRyVVV5NklZUnNGbHQ3SjY2MXZIcVdSN3A4N1dOTUhz?oc=5",
+      "source": "글로벌E",
+      "pubDate": "Mon, 21 Dec 2026 15:31:07 GMT",
+      "keywords": [
+        "보안·해킹",
+        "규제·정책"
+      ]
+    },
+    {
       "company": "한글과컴퓨터",
       "category": "IT 서비스",
       "title": "한컴, AI 직원 12명 ‘노마디안’ 내년 1월 국내 조기 출시",
@@ -114,13 +476,16 @@
       ]
     },
     {
-      "company": "KT",
-      "category": "IT 서비스",
-      "title": "KT, 서빙로봇 판매 5년 만에 접는다",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdHJoMzJOLXhjTlBrVEdhR2ZRMVY0TEFzLVdXUGUwUHpRV0trT1FnaGxfbXhBMTlzWkpxRDJZNXlSb2paaTF2QzQtaXZsY01aaHBtYlByd1R5ODRiNllDU3FRbDhwT3FJc3E1UUg1ckJYcGluTEtKN0JEM2p4SzBwRw?oc=5",
-      "source": "이데일리",
-      "pubDate": "Mon, 21 Dec 2026 10:51:09 GMT",
-      "keywords": []
+      "company": "카카오페이",
+      "category": "디지털 금융",
+      "title": "카카오페이, 마이데이터 기반 '멤버십 사후 적립' 출시",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBXY3dScVlTWnlWUlBCMzNwa2tJb1NGRXd5amw0RWg1cWRycHR1ZFpZR3AtQUJQT1otN2FhRmJEMDNwTEZ1ZS1BSW1rODBocDJnQ1E?oc=5",
+      "source": "매일경제 마켓",
+      "pubDate": "Mon, 21 Dec 2026 10:54:46 GMT",
+      "keywords": [
+        "신제품·출시",
+        "결제·페이"
+      ]
     },
     {
       "company": "삼성SDS",
@@ -132,6 +497,26 @@
       "keywords": [
         "AI"
       ]
+    },
+    {
+      "company": "LG CNS",
+      "category": "IT 서비스",
+      "title": "LG CNS, 가트너 '피지컬 AI 서비스' 보고서 등재…국내 기업 유일",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBWUHhhX3YyR1FjR29lT18ycGNvQzh3TGxGSTZLc0w4VUpLU0UtdmJGd1JuOUFaMDBfUVZVZkV3eFoxUjdlbjJ4Rkx1MEtRa2xDa2Q5Njd0QS1mR1ljSjFncTdsLWVuemdVNnlFWWxCdEN6TUR4?oc=5",
+      "source": "파이낸셜포스트",
+      "pubDate": "Mon, 21 Dec 2026 09:28:50 GMT",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "company": "KT",
+      "category": "IT 서비스",
+      "title": "KT도 서빙로봇 사업 종료… AX 인프라에 역량 결집",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBfY1FaU0ZTN2Q3S0FwWTVJSUh3SExabVctNUQ1bVJSZnFVeHQxZFpJbnVZZnd3cUV4alRJMDQ3ZTVHWGxnQzViWXBSSXJUdnlzUlU3Y3ZmdGhPdw?oc=5",
+      "source": "파이낸셜뉴스",
+      "pubDate": "Mon, 21 Dec 2026 09:26:40 GMT",
+      "keywords": []
     },
     {
       "company": "카카오페이",
@@ -207,10 +592,19 @@
       "keywords": []
     },
     {
+      "company": "네이버",
+      "category": "IT 서비스",
+      "title": "앳홈 미닉스, 네이버 ‘넾다세일’ 우수 브랜드 선정",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9JMkRfcmpMWjFTejZOMEh5ejZXNzJPZ0dLS3lSczVvVldKZUtZZDd3cUprZndTN3JDRVZQcE4wbEhnM0hDRDkwV1NwRGVCb2tiNmJLdw?oc=5",
+      "source": "이투데이",
+      "pubDate": "Mon, 21 Dec 2026 08:38:00 GMT",
+      "keywords": []
+    },
+    {
       "company": "두나무",
       "category": "디지털 금융",
       "title": "두나무 몸값 70% 급락…네이버 합병 새 변수 되나",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1rRm1GeXlUUE1NVVVyMTdEYkphQmpqeGNrVXJjcWstTTNXd0ROM3pQa1pvSTlsdTVQaTB4V1FGdEl2dkFDQUZCYloxdWNDQTBXMEQ4ZEF3V0xZYTlu?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1FQzFsSDFJNmhBSlcxeXFWMEltTTJPQjUtWElnU1NxVW5BTlFoalJjenhrWllvRldoYm4xdXNvTFh6bzdfNUd5WEd1SEJlckJGMTViRHBlMi1xdlRkMDcw?oc=5",
       "source": "MTN 머니투데이방송",
       "pubDate": "Mon, 21 Dec 2026 08:36:44 GMT",
       "keywords": []
@@ -245,36 +639,35 @@
       "keywords": []
     },
     {
-      "company": "네이버",
+      "company": "KT",
       "category": "IT 서비스",
-      "title": "\"네이버도 하는데 쿠팡만?\"…학계, 무료배달 '끼워팔기' 제재 우려",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5FLXVWMnJ3YkVtcHN0VmNGQndWUmk3TF9sa202ZFo5ZWFoSVdheTVyYkkzX3Z3cTB0UFN2WllzYlRsclFDWTFDbmpSUVJGMGR1d0lPSXB5TFFIUkJ4aU84?oc=5",
-      "source": "뉴스1",
-      "pubDate": "Mon, 21 Dec 2026 07:57:24 GMT",
+      "title": "KT 위즈, 배정대 두산행·김기연-천현재 영입…좌완 박성웅도 품었다",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wYnV5MHFPV3lrcVdmeEtoSC1SNjV3d09fMU5WWi0xakg2S3I0TC1YUmdIbEl6VlQxWlZ2Y0RxdmFfN213eXZ6VHVVaXc5NHFma2ZNSENwNS14REU?oc=5",
+      "source": "경기일보",
+      "pubDate": "Mon, 21 Dec 2026 07:53:29 GMT",
       "keywords": []
     },
     {
-      "company": "카카오페이",
-      "category": "디지털 금융",
-      "title": "NH투자증권, AI 전환에 속도…카카오페이증권 출신 이형주 영입",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAwWXZSQk1YZE9PVXk1cmdhQ2lUYk0wdDk3RkduWXdPNXNPVVc1WUx4aHVEeWt6TWN4ZXN2QUVMMTV4cGJkZEZGRnYweXB6VkVmYnM4MGZOaWExejNQamszcw?oc=5",
-      "source": "메트로신문",
-      "pubDate": "Mon, 21 Dec 2026 07:52:37 GMT",
+      "company": "카카오",
+      "category": "IT 서비스",
+      "title": "카카오페이, 코인베이스와 원화 스테이블코인 사업 '맞손'",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE14VFVtT0hfMk02eWdSckIxNU10cU14c2pZQi1aQm44M2hrSWNJdVlMU1N3V2hQTXk4dlY1LXp3djhOVGtySU9mZEtVV0NueWx1NmF5LU8yaXZ2eGFUeTJDStIBeEFVX3lxTE9XcGFqenJmVVBSaXI0Yno3V0U0eXotajFVMG8ydDVZaFBpNUExMFlsR2F5NWdvSUNXRU42cWFEWU5qc05SN2hLMXZtNHRDMWRPZXFHc0YyMnpzWl9uNjg5bEFqaWtGdHZOZDgzb0M2MEl6VG5hNG8yZw?oc=5",
+      "source": "뉴시스",
+      "pubDate": "Mon, 21 Dec 2026 07:52:49 GMT",
       "keywords": [
-        "AI",
-        "투자·인수",
+        "스테이블코인",
+        "디지털자산",
         "결제·페이"
       ]
     },
     {
       "company": "카카오페이",
       "category": "디지털 금융",
-      "title": "카카오페이, 코인베이스와 원화 스테이블코인 협력",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8wYTNWSWstY280VDNVeUxIbVptTXEta2s1M3pmUjlwSU92cHRsTTRkN3dqZkFfdGpOSk04YWgzTWlIQU9jZjZJS3A4dFFFNFlUNGRoVVI2b0JtcmJJ?oc=5",
-      "source": "뉴스핌",
-      "pubDate": "Mon, 21 Dec 2026 07:51:00 GMT",
+      "title": "카카오페이, 코인베이스와 원화 스테이블코인 사업 '맞손'",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE14VFVtT0hfMk02eWdSckIxNU10cU14c2pZQi1aQm44M2hrSWNJdVlMU1N3V2hQTXk4dlY1LXp3djhOVGtySU9mZEtVV0NueWx1NmF5LU8yaXZ2eGFUeTJDStIBeEFVX3lxTE9XcGFqenJmVVBSaXI0Yno3V0U0eXotajFVMG8ydDVZaFBpNUExMFlsR2F5NWdvSUNXRU42cWFEWU5qc05SN2hLMXZtNHRDMWRPZXFHc0YyMnpzWl9uNjg5bEFqaWtGdHZOZDgzb0M2MEl6VG5hNG8yZw?oc=5",
+      "source": "뉴시스",
+      "pubDate": "Mon, 21 Dec 2026 07:52:49 GMT",
       "keywords": [
-        "파트너십·제휴",
         "스테이블코인",
         "디지털자산",
         "결제·페이"
@@ -303,6 +696,15 @@
         "보안·해킹",
         "채용·조직"
       ]
+    },
+    {
+      "company": "카카오",
+      "category": "IT 서비스",
+      "title": "6명 美 스타트업 피클, 네이버·카카오 앞섰다",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9VNlZrSEx0YldFLXF0QWxtR2NXTHNxSl93WHhUaHBVRDNHdVRmN2pWQ3JHLTRCc1hkdGNLb2ZJWE9XaE9pNml3X3JaRnpacG54UDQ1SWJmTjlkUlZSQVEtUVZCam0yMmxtTUFpcTZsNGPSAXRBVV95cUxQNlpISUFxZFZUaWdaWDdEVDBiSFVOREh4dEtiNnZCR0pxZGVDNFRFT0x1MmtmZmllTlBMWmFNN3lSelR6U05mUGZCeDROQlFick5PS2lmaXRXWjM5VXRuRTZuR0J5QS1mMjhhRmhCcnV4VWF4OA?oc=5",
+      "source": "IT조선",
+      "pubDate": "Mon, 21 Dec 2026 07:42:20 GMT",
+      "keywords": []
     },
     {
       "company": "카카오",
@@ -367,15 +769,6 @@
       ]
     },
     {
-      "company": "빗썸코리아",
-      "category": "디지털 금융",
-      "title": "빗썸, 고객정보 털리고도 수집·활용 확대···'보호 없는 정보 장사' 논란",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9nOEE4U21SSVRzTkdtNExXM01DOWJvblJITEdiLWFkYnM0Z2FYTXN0Zk9MY2dFT05jTG0yMFJfYk9wM2g3Nm84cXlsMTFCUGZfMlcwbU5zZ3V1aDRVeWZQQmt3Q2gzZG1CTDNSeQ?oc=5",
-      "source": "스마트비즈",
-      "pubDate": "Mon, 21 Dec 2026 06:55:41 GMT",
-      "keywords": []
-    },
-    {
       "company": "SK AX",
       "category": "IT 서비스",
       "title": "SK AX, 글로벌 AI 협력 다변화로 기업 AX 사업 확장",
@@ -386,6 +779,17 @@
         "AI",
         "파트너십·제휴",
         "글로벌·해외"
+      ]
+    },
+    {
+      "company": "네이버클라우드",
+      "category": "IT 서비스",
+      "title": "[비즈톡톡] 네이버클라우드, 13년 만에 사업목적 추가… ‘정보통신공사업’에 눈독 들인 이유는",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQelVZY3FoZndaM1J6azlfdzI5MEl3VHNpSnk0bnNMcXJSWkZXMXYwLUQ4NUlaY1B1dVlZVkVSME1RNVNVdGVhdTc1RHFtLUNFUGlfU1RlbHRIQ3NfbExJM0doLWtRa2g2Wnk4dEhWenNQZ3lRN3VyZWh5alF6eVVpajVn0gGWAUFVX3lxTE1KZmJyUlFyRS0wTTZ5dGJETmtMc3BMOUhsNnlDLWc0MTRtT0M0di1DZXlpU1R4aWtPUDZxVTZnU0lYby00NWlaREpPbUY3ekotczY5Z0VGalczeGotWFV3djFtYVl4N212eXM0SFZMYmppSW1oU3VBQlJiSVhmTHZsODBHTGZVT1VIYWNHeUNqcWpoZlN6QQ?oc=5",
+      "source": "Chosunbiz",
+      "pubDate": "Mon, 21 Dec 2026 06:52:00 GMT",
+      "keywords": [
+        "클라우드"
       ]
     },
     {
@@ -413,22 +817,12 @@
     {
       "company": "토스",
       "category": "디지털 금융",
-      "title": "토스랩, 하노이 롯데몰·백화점에 ‘잔디’ 공급",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5NaTQxakg1V2RlYXE4aEwyd2dFYjRkTVBNZ2lhVTUzNllKcWswZGEyVXVoMFRtMXgwQ2FYZkZXTHBKSmE4YkFLZ1A3OHNIRU5YQlpEZlF3VzhjQ242TVRkWEppU2ZSMVdv?oc=5",
-      "source": "아이티데일리",
-      "pubDate": "Mon, 21 Dec 2026 06:33:21 GMT",
-      "keywords": []
-    },
-    {
-      "company": "네이버",
-      "category": "IT 서비스",
-      "title": "“친구 초대하면 네이버페이 포인트 지급”…네이버, AI 에이전트 ‘버드’ 이용자 확보 나서",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE56bkFrTUUwX3dxd3dlbldBOFJIbktXaG05alNzMnExVVdMeFRmUG1CVFhYNkcwUjhaaUVxX0FCV2xWLTNRR1dtT3NzdWZBWUZ1?oc=5",
-      "source": "문화일보",
-      "pubDate": "Mon, 21 Dec 2026 06:11:55 GMT",
+      "title": "토스뱅크, 인터넷은행 첫 장외파생상품 투자매매업 인가",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1DNDlEb2VtOEFYb2Z3QXdLVzB6M0ZaWWVDOE9DdEdSckZvbzNxVjY3NDFvYXpJMDRqQ2I0dU03TlJrWHdELUx6bi1tazRnMmVSV2lQLU9TWm1xN1c3bk1OeHdUeUE2LTdHUmc?oc=5",
+      "source": "뉴스포스트",
+      "pubDate": "Mon, 21 Dec 2026 06:28:43 GMT",
       "keywords": [
-        "AI",
-        "결제·페이"
+        "투자·인수"
       ]
     },
     {
@@ -443,31 +837,6 @@
       ]
     },
     {
-      "company": "토스",
-      "category": "디지털 금융",
-      "title": "토스뱅크, 인터넷은행 첫 장외파생상품 투자매매업 인가…금리·환율 위험 자체 관리",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8wbnFaSElTbDNDWXhmTU5CMG5uS0QxOXZVczRyVTFIcHdQWUlPQ3hPV3dsTUdtTTVJaS1wOGx6ODdLRF8wdTBOejdwM0xIQm81OWVlTXR1VktKNEZNd3pVczVNVU9ZTVRRQkg4Z2NR?oc=5",
-      "source": "알파경제",
-      "pubDate": "Mon, 21 Dec 2026 06:07:32 GMT",
-      "keywords": [
-        "투자·인수"
-      ]
-    },
-    {
-      "company": "카카오페이",
-      "category": "디지털 금융",
-      "title": "카카오페이, 코인베이스와 원화 스테이블코인 사업 협력",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9DcWpWZ1g4d3RlSnMtaEExT2x3ZHZNQ1RjRGZKR1czZnUtZkx3Nk44aGdHVmVocjRMMHFfejBFcXdwaFlRbUtHSEtyLUtHRk9y?oc=5",
-      "source": "문화일보",
-      "pubDate": "Mon, 21 Dec 2026 06:07:18 GMT",
-      "keywords": [
-        "파트너십·제휴",
-        "스테이블코인",
-        "디지털자산",
-        "결제·페이"
-      ]
-    },
-    {
       "company": "LG CNS",
       "category": "IT 서비스",
       "title": "LG CNS, 가트너 '피지컬 AI 서비스' 보고서에 국내 기업 유일 등재",
@@ -479,15 +848,6 @@
       ]
     },
     {
-      "company": "네이버",
-      "category": "IT 서비스",
-      "title": "“발볼·발등까지 수집”⋯쿠팡·네이버, 배송 경쟁 넘어 ‘고객 데이터’ 확보전",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9qTzB5eVFoWjZBN042RmlsYUdCWHlGVFlxUWd1dXhiQ1owOVVDbHc4YVNLOFRoaHMwU0xVdzA3a2ZiUzZkVHFHU1NXS0ZPNXM3cUxzcw?oc=5",
-      "source": "이투데이",
-      "pubDate": "Mon, 21 Dec 2026 05:56:00 GMT",
-      "keywords": []
-    },
-    {
       "company": "빗썸코리아",
       "category": "디지털 금융",
       "title": "빗썸나눔, 원주·동두천 에너지 취약계층 겨울나기 지원",
@@ -497,21 +857,32 @@
       "keywords": []
     },
     {
-      "company": "네이버",
-      "category": "IT 서비스",
-      "title": "미닉스, 네이버 '넾다세일' 우수브랜드 선정…3100대 판매",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA2UFY2ZWh2aDBuaDE1ZDBkZU4xRDRnVTg4amwyTTA4bXl6TmFuNTZib2lybm8xUVZVbVZNTDczLXQ0bVFrZUtBZXp6Y0RGVmhFMGg5SGxB?oc=5",
-      "source": "지디넷코리아",
-      "pubDate": "Mon, 21 Dec 2026 05:44:22 GMT",
-      "keywords": []
-    },
-    {
       "company": "빗썸코리아",
       "category": "디지털 금융",
       "title": "빗썸, 베로나(VERONA) 입출금 일시 중지…22일 오후 8시부터",
       "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9uZkhzMFg3bk5DWWFHakdsdTZ1RmJIbWxaSGE1SlhFd0tJYl8zaUVkV3p1MlVEY3VZTU9nYkF3M0d4cTJMS2M5cHR3?oc=5",
       "source": "코인리더스",
       "pubDate": "Mon, 21 Dec 2026 05:32:27 GMT",
+      "keywords": []
+    },
+    {
+      "company": "LG CNS",
+      "category": "IT 서비스",
+      "title": "가트너가 본 韓 피지컬 AI 서비스···LG CNS, 국내 기업 '유일' 이름 올려",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBtY2puU2JTZVp2NExhU0l6QkZjLTUyRlQ2Um5LelVoYTczZXp0SzFvRWJZVll0a0FlV21nZFpRVF9aWUdibmtnUEZnUUtQQVktVGhVTW9Uc1lsTVhOTmJCQVNHOWM2a0dSTVVvTEZrVGgxanPSAXdBVV95cUxQby1MamJqcWVZaG9sc0pnanV2M2NyQkFPU1IxTkFST0NhX1ktVVg3QmRPMG9YQUN3cUNJejBLR1lsWldGeWlVZ0syZ2lSdGMxMDhIcXYtT2RBengwZWxHandTcEVwRG5EdkpHRXlGLWtvTjlaak5xcw?oc=5",
+      "source": "여성경제신문",
+      "pubDate": "Mon, 21 Dec 2026 05:19:27 GMT",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "company": "두나무",
+      "category": "디지털 금융",
+      "title": "네이버·두나무 결합, 공정위 연내 결론 불투명…주총 재차 연기 가닥",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1mYV9RN3BMclpoVVBEakxKQklxTWhQT3h0R3ZGaVBPN0lYWDd3SlVFeTdyQXlSZXJjSl9xQ3NoY2VVeDFSUnJPMEVqMlNOXzVfZUQ5WFFSR3JnOG5uTGFWcTVjQm1vS3phYjdZZnZIZzRFUQ?oc=5",
+      "source": "인베스트조선",
+      "pubDate": "Mon, 21 Dec 2026 05:15:00 GMT",
       "keywords": []
     },
     {
@@ -526,15 +897,6 @@
         "투자·인수",
         "결제·페이"
       ]
-    },
-    {
-      "company": "카카오",
-      "category": "IT 서비스",
-      "title": "인천교통공사, 교통약자 이동 지원 서비스 ‘카카오T’로도 이용 가능",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1obGMteW45QXhEWGxBNnA1ODBYUk9JREFQaGNITm5OeHd3eExYTUFZTENIODVlT0tRcHotbEhsNXItXzVOeHgyVDREQlNteXFqa0xXY3M5eERGaXM?oc=5",
-      "source": "KBS 뉴스",
-      "pubDate": "Mon, 21 Dec 2026 05:13:00 GMT",
-      "keywords": []
     },
     {
       "company": "KT",
@@ -555,6 +917,15 @@
       "keywords": [
         "글로벌·해외"
       ]
+    },
+    {
+      "company": "KT",
+      "category": "IT 서비스",
+      "title": "FA 배정대, kt 떠나 사인 앤드 트레이드로 두산행",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5WZ2o4c2VJSURNRFlIZVR0VE5QMkRvVlBwV3BLNWhXNXkxa042eGRZRU9ONmpVbmdyZkNUcVMycE5kNThNOWs4WTJaVEJlTTBuM0J5cUduV2tlWFA1RVI2WDlLTDBjRXJuUXRJcWttNWl5dHYtY3pv0gF3QVVfeXFMUF9MMFIzR0JJNDQtX2ZaZFNZNzIyMWlNQ2lNVFlsckFrNFlWOWFLZno5TURLSjJPaDU0MS1XYUVjcjZaWUNwZmlpZ1FVcUdBVHAwX2w4WjNsbTVYcXRHbUV4OUtIZVMyZE1sRGdoLTRFbHBqNTVsUnc?oc=5",
+      "source": "MBC 뉴스",
+      "pubDate": "Mon, 21 Dec 2026 05:03:33 GMT",
+      "keywords": []
     },
     {
       "company": "NHN",
@@ -579,26 +950,6 @@
       ]
     },
     {
-      "company": "토스",
-      "category": "디지털 금융",
-      "title": "토스뱅크, 인터넷전문은행 최초로 장외파생상품 투자매매업 나선다",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4weHVpNFlEWUpQOW1fX2todF9CT0owVTZYNERKeGszaDduLXZKclp5RXdCaXU3NV80Z3ROOUJzYnVnQnlwdFpSUlZoV0dnY2dWbENZd0UzS2tUOFhNZnFCcklYbDM5VnRuYVRR0gFvQVVfeXFMT0YyelB5RC1uek9oV3hHSHNUcFZIU1h0cnZDeF95NWxLbFpHTFhCd1hYTFRVZGNTYVBRWklyV2NCTzllTUJndUVWXzhpVHhMaEprSVNPYmJ0eV9maW0yNjd6dnhzRmVhc2w5ZjJ6OFdF?oc=5",
-      "source": "투데이신문",
-      "pubDate": "Mon, 21 Dec 2026 04:50:13 GMT",
-      "keywords": [
-        "투자·인수"
-      ]
-    },
-    {
-      "company": "KT",
-      "category": "IT 서비스",
-      "title": "프로야구 kt, 울산시민야구단서 좌완 박성웅 영입",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51UUhHRUxQLW9LZ1hLUk5jc3JBWHhtWDlzYU1GNU0yckExMmtzemlKM1kwb3g0YW5NWVB2aFdublA4WXQzTmhZTG9yVnhCcEJad1I4VDA2U0RUbGvSAWBBVV95cUxORXNxNWVtUHBZdnV6bWZ5R3lkcl9QN0RyVWtzR3FXVHd0b1VUT2VtdXROZ3UwTmo5ZFJlZ2dwU0NfYmZ3VnBpeFNUNGNDVFRYcWoyVUpzckJFOXhTSzhkblk?oc=5",
-      "source": "연합뉴스",
-      "pubDate": "Mon, 21 Dec 2026 04:43:10 GMT",
-      "keywords": []
-    },
-    {
       "company": "KT",
       "category": "IT 서비스",
       "title": "[공식발표] KT 또 선수 영입! '한화 방출→울산 입단' 좌완투수, 4000만원에 품다…\"뎁스 강화에 보탬 될 선수\"",
@@ -610,10 +961,21 @@
     {
       "company": "LG CNS",
       "category": "IT 서비스",
-      "title": "LG CNS, 가트너가 주목한 피지컬 AI 기업…한국 업체 중 유일",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBNVVk5bkw2a3lJcnhKbEoxeTliYmpGZ0F2cWZENE5RS1FJZF9VclFvRHlWSTQ4YmxTZHVFZEZ3NDRxVEUyTkxQcHl0ZkZCMDgwV24xblZxUTBFcEk2cXBOazhyNHJWZk0?oc=5",
-      "source": "제민일보",
-      "pubDate": "Mon, 21 Dec 2026 03:44:58 GMT",
+      "title": "LG CNS, 가트너 피지컬 AI 서비스 평가서 ‘스페셜리스트’",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBzNlJhZ0FyU01ZSk40Sml3ay1VQVRrWHkwOWtjZ0FTOW9hSG02T29lcVdqUGNUc2M5dXVjUHptOEdySHhmMEhQTExuSU1FMFB1bHpUR3Y0YjlKMTNOX1dNOU9hdDdvTzZMU1Qw?oc=5",
+      "source": "물류신문",
+      "pubDate": "Mon, 21 Dec 2026 03:54:17 GMT",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
+      "company": "네이버",
+      "category": "IT 서비스",
+      "title": "네이버, AI 에이전트 '버드' 이용자 확대 총력…크리스마스 겨냥 물량 공세",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE42QWNnZGtua1FQd0lCQUxyNVpTQjZIQTdyOTRKUjR6VkxjT3RKRm9TWkRsNFB3OVZHYVhfWjBVaTluQS1lN2VEb0l5dFZfdzNWYXdLT05vbExxclVMVUJMNm83VzJfTjFwdGc?oc=5",
+      "source": "AI타임스",
+      "pubDate": "Mon, 21 Dec 2026 03:13:22 GMT",
       "keywords": [
         "AI"
       ]
@@ -672,12 +1034,12 @@
       ]
     },
     {
-      "company": "토스",
-      "category": "디지털 금융",
-      "title": "토스뱅크, 인터넷은행 최초 장외파생상품 인가…리스크 관리 강화",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9BZTV3dGl5TmlLOW0zQmlMeXU4YVlIUkhHdFloNk5UOHNGYkpJd3Z0c3dFMmVZLU1peU5yTE9DWmZtaFgxNjcxeThBa05UWkVjNGhianVTOEJ3RHpaT1NHaWdxMld6ZGVtbUd6LV9lUU5zUQ?oc=5",
-      "source": "인더스트리뉴스",
-      "pubDate": "Mon, 21 Dec 2026 02:05:04 GMT",
+      "company": "카카오",
+      "category": "IT 서비스",
+      "title": "인천 교통약자 이동지원 서비스 '카카오T'로도 이용 가능",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9CZHlPMkttSUcwV3ZzRHpKTE8tR196ZnlobGlOU3EyY0tTZTAzZUFybnVsbEM1OXpreXRNZE1Vd05PMjZaMi1PbjJ6aUZ2bDBPUkVaYWh5ZllvT1HSAWBBVV95cUxNTkp2bXNwUTZPU1NQVGpMTm1VZ3htU3lUUDMwSVV2QnFPSXk1d00tRmstaC1TNmlYM3otRkVaVXpDQ3lIcUQ3ZmhubUgydjlzSVJQU1FzZ0ppWUFlLVpzZWE?oc=5",
+      "source": "연합뉴스",
+      "pubDate": "Mon, 21 Dec 2026 02:01:26 GMT",
       "keywords": []
     },
     {
@@ -692,125 +1054,6 @@
       ]
     },
     {
-      "company": "KT",
-      "category": "IT 서비스",
-      "title": "KT, 장기고객 100가족에 겨울여행 선물…'12월 초대드림' 진행",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9YWGJHUDduVGsxNXh6aWJkS3RVVUJoRnlFWGNNaXVBaDBBekZ2Wmp2RmU0QkZGQVBoMEpJYzk5cEZfVzlKNVFqTm9ubXMyLWNxd3dWQ1dvOG5Bcm8?oc=5",
-      "source": "연합뉴스",
-      "pubDate": "Mon, 21 Dec 2026 01:50:22 GMT",
-      "keywords": []
-    },
-    {
-      "company": "KT",
-      "category": "IT 서비스",
-      "title": "KT, 장기고객 300명 강원도 스키여행 초청...\"장기고객 우대 확대\"",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1scExNZE1ZMkxzd2dHQnVWdlJTVW1sYkx5WGxaLXJXN28zYk5sb1N6aTgzVmlmdy1KOUFuMVVDcm4wazBldTFxRlFqTklPODlMbkpUMw?oc=5",
-      "source": "이투데이",
-      "pubDate": "Mon, 21 Dec 2026 01:48:00 GMT",
-      "keywords": []
-    },
-    {
-      "company": "토스",
-      "category": "디지털 금융",
-      "title": "토스뱅크, 장외파생상품 투자매매업 인가 획득…인뱅 최초",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9VdEo2RDZHblo2ZmdwUV94ajBxaGlpallfaFdlcGlNaHJIZFlZR0oyZndkUEh1MDdYVVVHNHllZXNYTHMxeEEzaG03dGNFT054czRCQjJaUGhDOXfSAWBBVV95cUxOX1RIVXJPOUI4ZXlXckZabjJJVmNqNFBRSU1JSFJYLU5scWR0SWdRS0VxNDRFNHR4aTMzMFN6UW1qOTNtV3ZRSHBFcEhJbC14TC1TcHdCNlRXMlphbmFhN2Q?oc=5",
-      "source": "연합뉴스",
-      "pubDate": "Mon, 21 Dec 2026 01:41:36 GMT",
-      "keywords": [
-        "투자·인수"
-      ]
-    },
-    {
-      "company": "카카오",
-      "category": "IT 서비스",
-      "title": "NH투자證, AX본부 신설… 본부장에 카카오 출신 이형주 상무",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE40dDUyelpvMS1HOExWVXRvSHhzcElVWUtnUkpEdUpzOVRBN0NDNzhKZmdnYVA5eXRQUzIzNTNOOEpja2hic0hiWWpudWgzNkk5QnIyTWZTVFlEX0doVEF2Y0pEbG9EVWp3VXZ1eUhZRy3SAXRBVV95cUxQMFRtbkM2dzB5dTJFcC1zRzFkd2FSVEtBSFdHdzNwS2ktYjV3b0JocGlCcHlnZkc0SjEwTlNsWnhpZWRIQU42ZWMzTmsweFJoREdqMnlnMEp4ak8weWNseXhqU0MwVjYxNldQQXRJcG9IRkJMWQ?oc=5",
-      "source": "IT조선",
-      "pubDate": "Mon, 21 Dec 2026 01:41:05 GMT",
-      "keywords": [
-        "투자·인수"
-      ]
-    },
-    {
-      "company": "토스",
-      "category": "디지털 금융",
-      "title": "토스뱅크, ‘인뱅 최초’ 장외파생상품 투자매매업 인가 획득",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1tclplYm0wcjBXY3R6ZzdxaUp3ZGtJOThqVXZUOVJzeDNtV1pna0xnNV93akVBQTB1RjlROUljc0h3b0hQY2dPTnBhbDdyMXVXQkFFM1JKdUwyYVdaT0w4bUNGQVM?oc=5",
-      "source": "디지털데일리",
-      "pubDate": "Mon, 21 Dec 2026 01:36:58 GMT",
-      "keywords": [
-        "투자·인수"
-      ]
-    },
-    {
-      "company": "카카오",
-      "category": "IT 서비스",
-      "title": "인천 장애인콜택시 '반디콜', 카카오T로도 이용 신청 가능",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE91aExtRnR5MUlWT0VwRy1fOXNZajFjLU9vYWlNUDNZLWhyZ3U0Tl9CRlJzSU9mczl1VVhjQkFzU2ZDeFFIbk5ST0pCNXJBVkc4QWVWRw?oc=5",
-      "source": "뉴스1",
-      "pubDate": "Mon, 21 Dec 2026 01:30:21 GMT",
-      "keywords": []
-    },
-    {
-      "company": "카카오",
-      "category": "IT 서비스",
-      "title": "인천 반디콜, '카카오T' 접수 시작…대기 시간 줄인다",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4tYXMzcVU1ckMzejMyZ2pOYTFabGlYNF9rMzUyeDB6bTZ4cHp2emZVTHZSaloyZjVSeXUtWHhOUnlRclo3RVZrN3J1N0JTRGVsTmNDZ0JGVTFoNHpzRmNta9IBeEFVX3lxTE9YUEZTZmZFc2g5cTVZNXgyRlhyUEdKX2hmajFSZUxlcnZQRGxIOHhrM3I5TDBQd255SXBUV2VIQ1dta2lhMkQ1bE5ZXzdhSk1hMEltcTYteUNwOUxNQjJjODFpdHFmUWV5YVpvOFVWTDhoSmFiTUZLNw?oc=5",
-      "source": "뉴시스",
-      "pubDate": "Mon, 21 Dec 2026 01:24:45 GMT",
-      "keywords": []
-    },
-    {
-      "company": "NHN",
-      "category": "IT 서비스",
-      "title": "[특징주] NHN, AIDC 투자 확대 분위기에 주가 14%대 상승",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBURmkzeE43a2ZVQmcwWWxxUDlhUlpqa3owZjhQT3R0bDdJWVVGc2xJc1g1aVA0MmtwZ3lZdm9Sa1N0M2xtSXVvUE0yRGVZbTNCbUJObnF0X2hDd9IBWEFVX3lxTE43czRsS1RRMTZRYUpPb1lEdFRPTEtSREVqRDdwZXN6Nm9OdHNEdG5SYUZMN0xXVlVZZ2twNzlHeGZ4eVpVMDNvdGJiR3pDQzhNZFdySnhWSHM?oc=5",
-      "source": "아주경제",
-      "pubDate": "Mon, 21 Dec 2026 01:22:25 GMT",
-      "keywords": [
-        "AI",
-        "투자·인수"
-      ]
-    },
-    {
-      "company": "NHN",
-      "category": "IT 서비스",
-      "title": "[장중수급포착] NHN, 기관 5일 연속 순매수행진... 주가 +14.22%",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBvZTV0SEppcGVjM01DMjhBLXJ2LXRQRHlPYy1UX1V3ODJsSG9GQlMxdmh1STRQLVpDeUpialZFdHp4MVNtN2xHUXMtbnhFWFdESVB5TG5Vc2paNEEz?oc=5",
-      "source": "뉴스핌",
-      "pubDate": "Mon, 21 Dec 2026 01:16:00 GMT",
-      "keywords": []
-    },
-    {
-      "company": "LG CNS",
-      "category": "IT 서비스",
-      "title": "LG CNS, 로봇 사업 성장성·실행력 인정...가트너 보고서 韓 기업 첫 등재",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1iNnVKOEsyS1BnYV8wZzJobGs5aC11UnozQUI1R1BaN2VNRkt2Q1VubHJ6RXprcHJwX2lIdVV2dXlwajF2OUZZZVU5VWp2V2NpdzBoQ0NnalE0LW14?oc=5",
-      "source": "MTN 머니투데이방송",
-      "pubDate": "Mon, 21 Dec 2026 01:09:51 GMT",
-      "keywords": []
-    },
-    {
-      "company": "네이버클라우드",
-      "category": "IT 서비스",
-      "title": "한국외대, 네이버클라우드와 ‘바이브코딩 경진대회’…355개 팀 참여",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE41R0ZMdUFRMUZmVWZJYV9IaHBxTG9xZmltMXNCcW0wejZLSmp3cEgzcmNNalZnS2Q2RG1tanJuNnRUS2VscmhScHRnQTNqM29FdDMtLURTekFFZE42Q0J5bGstb0hvZ0x6LWw5Yw?oc=5",
-      "source": "와이드경제",
-      "pubDate": "Mon, 21 Dec 2026 01:08:45 GMT",
-      "keywords": [
-        "클라우드"
-      ]
-    },
-    {
-      "company": "카카오",
-      "category": "IT 서비스",
-      "title": "NH증권 AX본부 신설…본부장엔 '카카오 출신' 이형주",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBURVdzZ19NaDg2THFwNldvV1drTGhLQkVBTVBBb1JyTE5Ka1ZpamRUd3NVN1dEZFhhZU1ZSlBLZjJkWkZzZGN4cU00OGVMTS1kVkhIOEFxR1JmdTVaTFQxcEk0UU0zcThfdmx2SkdTQ0VaMGc?oc=5",
-      "source": "마켓인",
-      "pubDate": "Mon, 21 Dec 2026 01:07:19 GMT",
-      "keywords": []
-    },
-    {
       "company": "네이버",
       "category": "IT 서비스",
       "title": "네이버, AI로 K팝 권리 침해 상품 16만 건 차단",
@@ -822,43 +1065,19 @@
       ]
     },
     {
-      "company": "카카오페이",
-      "category": "디지털 금융",
-      "title": "NH증권, 신설 AX 전략 총괄에 카카오페이증권 출신 영입",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5LQS1WV29IUzdQTzZRaVZ0ZVo1R0tkNUExN3VaNm5BR2trVXQ1NWg5TjRYb2tEUVBkUm9INVJMWFA3MTV6eTdxeF9pejZlV044TU1Qd2N2STcxaVXSAWBBVV95cUxNZ2paeDh4QVljV2F1WHExZGJRZnZFZFZUQ1NvMzJUdTJVam1adVZCYkFzQ190TGRJblljZ0tTOWxMeTk5enlVWGNpQTh6dzkxMVlCV2NBMjJkUGdXQ1RZNmU?oc=5",
-      "source": "연합뉴스",
-      "pubDate": "Mon, 21 Dec 2026 01:04:55 GMT",
-      "keywords": [
-        "결제·페이"
-      ]
-    },
-    {
-      "company": "LG CNS",
+      "company": "카카오",
       "category": "IT 서비스",
-      "title": "LG CNS, 가트너 ‘피지컬 AI 서비스’ 보고서 등재…韓 기업 최초",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUTlrNFRoMGJfTEt0bVppcVY0Q3l5WWt1bDlWYmcyZDZqLTUtTzFOQngwdjFBa0tXUzBoUmMtaEctdktPcFBEdGk0bm54bTdaLTJzX19wMndWX3BzaUNzZi1pcGVBMDBYMElxdzd1aGN0bFp5N3RLdEVJb25nTGY1UzVn0gGWAUFVX3lxTE9sb2tpcldIOW5RelRXdzBkWFZDU2JLS2ZFVF9CWDhzNGVpdGpGVFM0QTJIMUhWUnFMd1F2SHUtSVdYSWZfREtiMlJSeGpqRFVBaGF3cTJRY3Y2QVNnekxjZkloYWVrRGFoVUZpMFdGNDN5WjhSQlBFa3ZWQkJNRDJfWjF3dkE2SXpVcGhzQmI1OGQxQjc4QQ?oc=5",
-      "source": "Chosunbiz",
-      "pubDate": "Mon, 21 Dec 2026 01:01:34 GMT",
-      "keywords": [
-        "AI"
-      ]
+      "title": "안산문화예술의전당, 카카오비즈니스 어워즈 채널 임팩트 부문 우수상",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1pZFI1VWxMTUtrYm5NdEpPSGk0Z05WSkRvM3BKSWx5RmtYU2JqWTVGWWVCajhjd1h2ektYcFF3akVrQ1JuOFVWYlkyTkVZS3l4aWhXRk8yTmJydw?oc=5",
+      "source": "브릿지경제",
+      "pubDate": "Mon, 21 Dec 2026 01:03:00 GMT",
+      "keywords": []
     },
     {
       "company": "LG CNS",
       "category": "IT 서비스",
       "title": "LG CNS, 가트너 선정 '피지컬 AI 전문기업'에…국내 최초",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1QcFdIWXVrNWRxd3owYTJHX0RRWF9xOWJLaWZFNUt3dWJBQXctdHNsWnRnbjFvV016cE5CczltaThvQ1p2MGpyb3g1dWNSLW1qOEN3X05TYjNKN00?oc=5",
-      "source": "연합뉴스",
-      "pubDate": "Mon, 21 Dec 2026 01:00:07 GMT",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "company": "LG CNS",
-      "category": "IT 서비스",
-      "title": "LG CNS, 가트너 선정 '피지컬 AI 전문기업'에…국내 최초",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBMYTRxUnNWVHhyWU5XaWZUanlXZTBUZ1VyaF9iOUFFbHdzMmpteWxkZGlYZnczVHNPY2luUzh3cFpGdWhMa2ptZlNSNFdZMXU4ai1RNlUyMFVWRlZXQXoxZtIBYEFVX3lxTFBMYTRxUnNWVHhyWU5XaWZUanlXZTBUZ1VyaF9iOUFFbHdzMmpteWxkZGlYZnczVHNPY2luUzh3cFpGdWhMa2ptZlNSNFdZMXU4ai1RNlUyMFVWRlZXQXoxZg?oc=5",
       "source": "연합뉴스",
       "pubDate": "Mon, 21 Dec 2026 01:00:07 GMT",
       "keywords": [
@@ -879,6 +1098,15 @@
       ]
     },
     {
+      "company": "KT",
+      "category": "IT 서비스",
+      "title": "KT, 장기고객 100가족 초청 '초대드림 스키캠프' 진행",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0zMHFaejZHcVpqVFFNQktBYnpwNUhtY3BmRnI4U1YweGpxMXFGR2JCX2ZROWs5RVFEVTR6Qi1GczdjQVJUS0wwMGs1WmxmZw?oc=5",
+      "source": "전자신문",
+      "pubDate": "Mon, 21 Dec 2026 00:45:13 GMT",
+      "keywords": []
+    },
+    {
       "company": "두나무",
       "category": "디지털 금융",
       "title": "하나·한화·삼성, 두나무 지분 취득가 대비 1조5400억원 평가손실",
@@ -890,15 +1118,6 @@
       ]
     },
     {
-      "company": "KT",
-      "category": "IT 서비스",
-      "title": "KT, 장기고객 100가족 스키캠프 초청…내년 전국 확대",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5rRGxQNFV5eHlKbnBya0owbVJiQmY3NVBkRks5YTEwOFM1VDkwaFp6ZXlqS25CZndMYW93QVRPTDZvRTB6TURHbWhESDBhUDNENXBRRkVzUTlMVHFC?oc=5",
-      "source": "뉴스핌",
-      "pubDate": "Mon, 21 Dec 2026 00:43:00 GMT",
-      "keywords": []
-    },
-    {
       "company": "카카오페이",
       "category": "디지털 금융",
       "title": "NH투자증권, AX본부장에 카카오페이증권 출신 이형주 상무 영입",
@@ -907,34 +1126,6 @@
       "pubDate": "Mon, 21 Dec 2026 00:34:00 GMT",
       "keywords": [
         "투자·인수",
-        "결제·페이"
-      ]
-    },
-    {
-      "company": "카카오",
-      "category": "IT 서비스",
-      "title": "카카오페이, 美 코인베이스와 원화 스테이블코인 해외활용 추진",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5xc3R0MDFhVXBPbUJDcThqczQ5T1JfeU93Mm5SakcyUFo4QjFzNWota1k3MUlmdnpvazhQdnJ3OGNpbTZlWUZZVTBHMTZQQjNNVTFSTnJGUUM0OXPSAWBBVV95cUxPMTlMdDVTaVlzNHRwUXNZUHJUUEFyaFoxRzVCajhEQklEcjFzNkxEeXpJUjNBclA4QlFDMC1YVjd5UWJtTEthWnpjaGFuREc2QUNDNmtxUGtfY3NIM3g3SEc?oc=5",
-      "source": "연합뉴스",
-      "pubDate": "Mon, 21 Dec 2026 00:28:08 GMT",
-      "keywords": [
-        "스테이블코인",
-        "디지털자산",
-        "글로벌·해외",
-        "결제·페이"
-      ]
-    },
-    {
-      "company": "카카오페이",
-      "category": "디지털 금융",
-      "title": "카카오페이, 美 코인베이스와 원화 스테이블코인 해외활용 추진",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5xc3R0MDFhVXBPbUJDcThqczQ5T1JfeU93Mm5SakcyUFo4QjFzNWota1k3MUlmdnpvazhQdnJ3OGNpbTZlWUZZVTBHMTZQQjNNVTFSTnJGUUM0OXPSAWBBVV95cUxPMTlMdDVTaVlzNHRwUXNZUHJUUEFyaFoxRzVCajhEQklEcjFzNkxEeXpJUjNBclA4QlFDMC1YVjd5UWJtTEthWnpjaGFuREc2QUNDNmtxUGtfY3NIM3g3SEc?oc=5",
-      "source": "연합뉴스",
-      "pubDate": "Mon, 21 Dec 2026 00:28:08 GMT",
-      "keywords": [
-        "스테이블코인",
-        "디지털자산",
-        "글로벌·해외",
         "결제·페이"
       ]
     },
@@ -970,17 +1161,6 @@
       "keywords": []
     },
     {
-      "company": "LG CNS",
-      "category": "IT 서비스",
-      "title": "'LG CNS 우군' 佛 파스칼, 사우디 AI 맹주 휴메인과 '중동 양자 생태계' 판 키운다",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE94NUhlZkVxSFVKSGRJTFdiWVZQLUtlSHluUm92d3F4dVBaTjRhY2djY3VyUEV5QVV1OXBWQnppVXUtZldoTXF0S0lFTGZGVTlNbFVyMkdNMHF3QXBlRk9NWnZUVQ?oc=5",
-      "source": "더구루",
-      "pubDate": "Sun, 20 Dec 2026 23:49:53 GMT",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
       "company": "삼성SDS",
       "category": "IT 서비스",
       "title": "삼성SDS 새 엔진, AI 보안…영업이익 1조 시대",
@@ -994,14 +1174,15 @@
       ]
     },
     {
-      "company": "코인원",
-      "category": "디지털 금융",
-      "title": "[아침코인] 12월 21일 USDS(유에스디에스) 64%↑ STRK(스타크넷) 20%↑ 등",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAwWUN4YUtlOFpZNkl6ZVZuUVhPZkNmc09GRGV0dHFEZFJnTkhtZDB5UGhONkZURVVCbXBlSENkWUF0eUtVN3lPZlRGRXVKLW1idnJWZDBCUFZxVVJCcl9idTFnME56Qkp6TUxCSjRPQjk5dw?oc=5",
-      "source": "디지털애셋",
-      "pubDate": "Sun, 20 Dec 2026 23:30:00 GMT",
+      "company": "네이버",
+      "category": "IT 서비스",
+      "title": "경과원, 도내 혁신기업 민간 투자유치 지원… 네이버페이ㆍ코드박스와 맞손",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5GeUhocGctekpNYmxTVGVSWWZDN2JwdGZ0dXZrSVkyZlJMeEgyRkN1cVBfUWNQbzhwMkRUUFdEY1hDVHA4MEZnZmlPaVJWSlJuWG1BOEFCcVY3RU9KbEJCRXJ4Yw?oc=5",
+      "source": "쿠키뉴스",
+      "pubDate": "Sun, 20 Dec 2026 23:37:39 GMT",
       "keywords": [
-        "디지털자산"
+        "투자·인수",
+        "결제·페이"
       ]
     },
     {
@@ -1037,26 +1218,6 @@
       ]
     },
     {
-      "company": "네이버",
-      "category": "IT 서비스",
-      "title": "쿠팡 적자 쇼크에 치고 나간 네이버·컬리 [2026년 유통결산 ②이커머스]",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBRVlN2aWl1X3RMamZYMXhEMl9JanRKcldOZ3Q5eVZJUm1VRmVlVHFldEZMcXB6SnkwQmlSdUtDdUk1RkpfS2gyV2NLN0xlTTVpQjlMY19KRXRjTVE3SkJKa0dyVk9DdWlfTFkxTVo1LVhyZUE0cW5MVEhOUlc?oc=5",
-      "source": "한국금융신문",
-      "pubDate": "Sun, 20 Dec 2026 15:00:00 GMT",
-      "keywords": [
-        "실적"
-      ]
-    },
-    {
-      "company": "네이버파이낸셜",
-      "category": "디지털 금융",
-      "title": "네이버-네이버파이낸셜-두나무 3사 공동 기자간담회 〈연합뉴스〉",
-      "link": "https://news.google.com/rss/articles/CBMi1gZBVV95cUxOM1czU1NZVklocG5pT1VsampWTHFoMmRXaS05YU5sR1ZCSTBCQ0ZwTjVlMlJjV3ZBcnJlZE01QXVuYWxQZHhBWG5LSEg3NU5JUWxETDhlcUVSdUtYLWY4MzJHUjN5cDlOZWNLOUM3MjVtYTdqTnZ2Y1NOR1B4SUNYbkN4QWVHTzNud2s3Z2Z0bVd5SnV4b1ZyaWZXZmNoT1JrclY5cTZGZjFJQmN3WnVtOW9zQU02WWd0SzIxRGdVX0NCaUZTSGJ0SXl6bDhZYVdhLVZvc3NYUmpJeFNaZkNXLVVhMC04dDZxWGUzVjJlZExmQjZ5OE9VZTZLdlFmdlpzT0ZTVjVIQXJkbjZ4MGxsaWduM0Y1d1JqdDExSTVSMmd5SmcySmVNTmFsXzVOY1ZSaHZxdFNjLU5nVm55Y1hsVVV1Y25lS29ZUXZaanhPY1BVNEtoQ0piSVc5QkluMzM4TmZMbE9zbUItYndrZ296YndvWkcxakdpWGNWMEJJbkxIYWIwUHU3VHg4U2hnY181S3JuTXdSX3ByZFlLWmFCQnZDQlYwMXJscjFEZlhrQmxnbEpldWNXVXN2a0RqTjdQTjN1SzA4SHJDS093cEQzQzFBSkVqa1o0RTNIWFpYODRBUHZIUERBcUl5SnJ2QjR3LVdMQkVNUTRmcnBfcHNzNmRXZFE2S0Y4RFVzS3dOYjBFSWwyUDFJQUN2NU5uN2dyZ2VELURXdHVucTY2azBhVFY0ai0weWpjZHZZWlU4N1RiVlhVSUhEXzdRWHExdmY1ZUtzb0hPcWRsZFk2eHdVN1dIdnZrT0hiQUJyWWMwTDVQS3NrWm53SGZhOTFQc1ZDQWNPVDQ4MFZnbnV3MGVMeDNLTGZPdFBJaGRRVGx6SENRV2NYbVFkX2NHNDByTUVXVjVudl9rSWp0ZEljRVFvclNLUW5fTGZqNk1lRlFOTnduanBnVXlHSUs1ZFlBSzlkZ011NDFkQTlBN1RlUkZsVmVKZUhteXNvY0hIZG5aVV8zT0lnd0dKLUkySVBjajVmNHZER2t0eXJURWtqZ3dwTzd6RTVSRDhzRWR3eE9keGFjY3Y1N3ZUbEtBd0hCN0l2LWFyek9mUnp1cXI2R2JSZjlaWnU4QQ?oc=5",
-      "source": "전자신문",
-      "pubDate": "Sun, 20 Dec 2026 13:22:42 GMT",
-      "keywords": []
-    },
-    {
       "company": "KT",
       "category": "IT 서비스",
       "title": "삼성, KT 잡고 5연패 사슬 끊었다",
@@ -1074,17 +1235,6 @@
       "pubDate": "Sun, 20 Dec 2026 09:28:26 GMT",
       "keywords": [
         "AI"
-      ]
-    },
-    {
-      "company": "컴투스",
-      "category": "디지털 금융",
-      "title": "컴투스, 서머너즈 워 e스포츠 ‘SWC’ 10년 성과와 향후 계획 공개",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1xeGNORENfcUU5Z3F2bDlrd0JlbjFydGYwaDNsRUtueHd6Ymw3cGhFeTJsNThFdXpSdFlGMGZTOEdXNjItMno5Ynd0MnFqOG1rRkpSSjA2aW90SjlVblRWTnlXQ0dQUUR3NHB2MA?oc=5",
-      "source": "워크투데이",
-      "pubDate": "Sun, 20 Dec 2026 08:46:27 GMT",
-      "keywords": [
-        "신제품·출시"
       ]
     },
     {
@@ -1132,17 +1282,6 @@
       ]
     },
     {
-      "company": "카카오",
-      "category": "IT 서비스",
-      "title": "“주말 기차표 예매해줘”···네이버·카카오, 빅테크와 AI 비서 맞대결",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9IR2h2X3pUM2l6aW9ZZzJleFIwa0Q4T1NsWEtMcWROMVJLTlA0WWFFNnp0TkFUc1lxWjhvcjR4SmxHSUlnS2ZacktmSW1sNGZMVHNtUF9xbVdscVJsQ1dXN1N5NVJGMFV4cFpnRnJWX0RoQdIBdkFVX3lxTE1hTU9sc3lCWEhZX09rMThHclJLSTc4anhSVHN3QjRvcXNWMDRfdE5tMDVFc1JabDRNUjJOTE1MNWJPSkdiTXp1RWd3dDFJNDJYYmJxOXJZOU1kVTZSMF9fN2FwNm9fTTh4dmV5S25ZS2JicUxrb1E?oc=5",
-      "source": "시사저널e",
-      "pubDate": "Sun, 20 Dec 2026 00:00:00 GMT",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
       "company": "NHN",
       "category": "IT 서비스",
       "title": "NHN클라우드發 연쇄 해킹…개인정보보호법 위반 소지 '수두룩'",
@@ -1152,28 +1291,6 @@
       "keywords": [
         "클라우드",
         "보안·해킹"
-      ]
-    },
-    {
-      "company": "LG CNS",
-      "category": "IT 서비스",
-      "title": "LGCNS '클로드' 손잡고 AX 확장 나섰지만, 현신균 보안 악재 수습이 관건",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE04aHJ3SmxNcTd4Wi1YOTVsOGRsS3NjcFpJU0ZnY1BReVJhTVZfRjM0RkNaTkI4SFlaVW5ib0Q5X1RhQ1JNemM3ZEZrWjE4QWtBOVduU1FSTTNuUFhPZm5sNGlOTkRsX0lqYWFLcGFLb2NMMms?oc=5",
-      "source": "비즈니스포스트",
-      "pubDate": "Sat, 19 Dec 2026 21:00:00 GMT",
-      "keywords": [
-        "보안·해킹"
-      ]
-    },
-    {
-      "company": "카카오",
-      "category": "IT 서비스",
-      "title": "AI가 플랫폼을 없앤다는데, 카카오는 왜 플랫폼을 차렸나",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1NMU12bDJqY1FxUVg3aldBS1hBTjczOFpRWHphOTgwbmUwQ1ZMYmNPTjB4cEotUmVPYzdHOGczSk5BZDZldU5GdkZlTDJEZ3Y2Y3VkMg?oc=5",
-      "source": "바이라인네트워크",
-      "pubDate": "Sat, 19 Dec 2026 10:52:02 GMT",
-      "keywords": [
-        "AI"
       ]
     },
     {
@@ -1214,6 +1331,15 @@
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9RclhadFFYUGxKeFoyc3VfVWNoYmFCSmVfSmhSeFpQTXJ0MzlWU2RvZTNpRWthYUNWYkNFcmhuYnVFVHVIcERyTFZJMEYxMFYxeDNBUWZzT2ZLQjZyX1BGUG9ISHM?oc=5",
       "source": "서울경제TV",
       "pubDate": "Fri, 18 Dec 2026 04:14:12 GMT",
+      "keywords": []
+    },
+    {
+      "company": "두나무",
+      "category": "디지털 금융",
+      "title": "두나무 장외가 13만 9000원…네이버 교환비율 재산정론",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1IZ1BVMm03dFhfXzVkUVZReUduUF9JRURxdG9VUW4zU1hadFN5Sm1BMjNWUHBEd3l4dVM3ckprNWVLampsRmZMdFUyTFlBR052RlZaZWZtTTRrU1pILWFuZXFpaXlVaDNS?oc=5",
+      "source": "자본시장뉴스",
+      "pubDate": "Fri, 18 Dec 2026 04:10:00 GMT",
       "keywords": []
     },
     {
@@ -1261,15 +1387,6 @@
       "keywords": []
     },
     {
-      "company": "더존비즈온",
-      "category": "IT 서비스",
-      "title": "더존비즈온, '레드하트 프로젝트' 지역 학생 영어교육 기회 확대",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ZMmU5eVZGUG5vQ01QbVNPWTRJc25YSGdBeERBMWlzc2tRZVhhTlBhMGUtcmY5OHRWYm1WYzd5SXZTUnpSOEViRkJiMHVSaWdaRWtpUDlTWUNRcVVm?oc=5",
-      "source": "뉴스핌",
-      "pubDate": "Fri, 18 Dec 2026 01:04:00 GMT",
-      "keywords": []
-    },
-    {
       "company": "빗썸코리아",
       "category": "디지털 금융",
       "title": "빗썸, AI 전면 도입 추진…고객 서비스부터 이상거래 탐지까지",
@@ -1305,19 +1422,6 @@
       ]
     },
     {
-      "company": "코인원",
-      "category": "디지털 금융",
-      "title": "금융사 투자가 독 되나...디지털엑스·코인원, 대주주 지분 규제 변수로",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA1TGxkcV9oOFF2UE1oM3lmOXNPUHVkMXdjV2dzVHFlMVlRclE4SFpOejRMTG45ZXdzZHVkYXAxd1lpSjAtenZ2Zmx0cFV1dXdXakFuRDFaN0t4X0lQMV82UlpTa2E5S2FHM29fVmNVR2VTQWs?oc=5",
-      "source": "디지털투데이",
-      "pubDate": "Thu, 17 Dec 2026 22:32:06 GMT",
-      "keywords": [
-        "투자·인수",
-        "디지털자산",
-        "규제·정책"
-      ]
-    },
-    {
       "company": "NHN",
       "category": "IT 서비스",
       "title": "데이터센터 나눠도 관리 권한 뚫리면 줄줄이…NHN클라우드가 드러낸 보안 맹점",
@@ -1342,15 +1446,6 @@
       ]
     },
     {
-      "company": "삼성SDS",
-      "category": "IT 서비스",
-      "title": "현대오토에버, 삼성SDS 출신 신계영 대표 영입…그룹 AX 가속화",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB5QVIzakpMZlhCY0gza0h0RmxsSU1kaHlUNU84eVFUSUNsSWVEMEw4V21zWkszdzh0RjRWWXE2WFM0bHBlTFlfSWtxZU1FR2JVWVozbnUzUXdCdFpyTDhZU1NJc2U?oc=5",
-      "source": "매일일보",
-      "pubDate": "Thu, 17 Dec 2026 12:43:50 GMT",
-      "keywords": []
-    },
-    {
       "company": "컴투스",
       "category": "디지털 금융",
       "title": "컴투스, ‘SWC’ 10년의 기록…전세계 19개 도시서 개최",
@@ -1358,19 +1453,6 @@
       "source": "매일일보",
       "pubDate": "Thu, 17 Dec 2026 12:31:10 GMT",
       "keywords": []
-    },
-    {
-      "company": "네이버클라우드",
-      "category": "IT 서비스",
-      "title": "네이버클라우드, AI 팩토리 중심 조직 재편…글로벌 고객 확보 총력",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5NSkxiZ1B5cWFxWjVWQmx6MmxpMVdhQnF4aWpSQV9xSkhRbnJ1UUoyRGtEOW12Y2ozSG9zRXJqcmtyYXlBOHJaYXlrVmlJWThjUWfSAVNBVV95cUxNTWhjaHlRRUhWQWtvQXRiMkFNald6OGRXTllCNUZEbHVpTlYtVTBHSDA3N1Q0UFdMTUw1RFZ5R1NoUEZ2MzRlZzFkbnozTUVYTHZwcw?oc=5",
-      "source": "서울경제",
-      "pubDate": "Thu, 17 Dec 2026 10:58:12 GMT",
-      "keywords": [
-        "AI",
-        "클라우드",
-        "글로벌·해외"
-      ]
     },
     {
       "company": "컴투스",
@@ -1384,86 +1466,12 @@
       ]
     },
     {
-      "company": "네이버클라우드",
-      "category": "IT 서비스",
-      "title": "네이버클라우드, 국가AI전략위에 '민군협력 AIDC' 선보여…\"핵심은 AI 인프라 운영 기술\" l NAVER Corp.",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9DMXg4MDlmMFdKV21YM2prbGxhSTBNYl9fV0hlRFROX1hibmhjbUhLcU9HM1lJckpKUUVnMlcxYlBscW9ONWtta21TaWxfaWVKM3ozYXhZbExXa1h5bTcyamlQU3JDUmhkZ2F6OUFhQXkwQQ?oc=5",
-      "source": "NAVERCorp.",
-      "pubDate": "Thu, 17 Dec 2026 09:02:36 GMT",
-      "keywords": [
-        "AI",
-        "파트너십·제휴",
-        "클라우드",
-        "신제품·출시"
-      ]
-    },
-    {
-      "company": "네이버클라우드",
-      "category": "IT 서비스",
-      "title": "네이버클라우드, 軍은 통제하고 민간은 운영하는 ‘민군협력 AI 데이터센터’ 제안",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4eGFhMlRDOWxzZDhoYUJ1MTNBNUFrT2l3c1lQWmpIR2V2dEtmeV92YkctWFZ6SkhzaW9PWnpBZnJ0cXhfUFlTY1VCUEhFNGs2cVpOZnRRX25GMVlwVTJrbGFaX0huaVk?oc=5",
-      "source": "인공지능신문",
-      "pubDate": "Thu, 17 Dec 2026 08:48:16 GMT",
-      "keywords": [
-        "AI",
-        "파트너십·제휴",
-        "클라우드",
-        "데이터센터"
-      ]
-    },
-    {
-      "company": "네이버클라우드",
-      "category": "IT 서비스",
-      "title": "군은 통제하고 민간은 운영…네이버클라우드, 국방 AI 인프라 모델 제안",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBBYVVWU2lmLW1KVjB2OGQxM0lPcmdzRXVaUGlBeWhBRDl1UDhwMEtZLTlncjVEdVBfcDcxTHdFd1dlc1BsSE91YllBM0NvMEhRaFZkN21aVWJ2VmcyYmJTaDdlcTk?oc=5",
-      "source": "디지털데일리",
-      "pubDate": "Thu, 17 Dec 2026 08:03:59 GMT",
-      "keywords": [
-        "AI",
-        "클라우드"
-      ]
-    },
-    {
-      "company": "네이버클라우드",
-      "category": "IT 서비스",
-      "title": "네이버클라우드 ‘AI 팩토리 플래닝’ 조직 신설… “인프라 확보 넘어 수익화”",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUlNqRVd5dG5JcDU2cnBNYTAzWTZVdUh1RFdyTVRvSVlEamdROVNXT1FwMkVweWVmR1VXSmJHTm9uWS1QWV9FZUJoQnF5ZFFGR1JEel9aWlQ2eWZDd2hPcjBxbzZhRXFXd1pyaHcxdE9rdWp6RFc0Qk84OVFqSE9ZVDJ30gGWAUFVX3lxTFByRFlvQmtvT3BNZzhGVGxULUY5VFkwem1Fd2dSTjJ1bUVkWDdPLXNiT0IzY3JhSDVIa1lTS3piMEUtT2ozS0ZJdW9qT21pYVhtWnFUa0NIbjNSdFpIX1ZNRDl4Ti1PNzFyQk8ydndWclVPQWJXU09pangxV0k3ZnBQQndUdkwxN2ZSckVjWEh4Mzh4dXlTZw?oc=5",
-      "source": "Chosunbiz",
-      "pubDate": "Thu, 17 Dec 2026 07:40:00 GMT",
-      "keywords": [
-        "AI",
-        "클라우드"
-      ]
-    },
-    {
-      "company": "네이버클라우드",
-      "category": "IT 서비스",
-      "title": "네이버클라우드, 국가AI전략위에 '민군협력 AIDC' 제시…\"군은 통제·민간은 운영\"",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9BWXg4RmlYODNxMHd3SEpOc2hHM0NEWVlXc092czBqNkhFR2Vna0VlVEVtZzUxZXBWa2JoaGxqeGhCaVM4dHJlNFR5dHR5YUlVVkxyY3dn?oc=5",
-      "source": "지디넷코리아",
-      "pubDate": "Thu, 17 Dec 2026 07:32:20 GMT",
-      "keywords": [
-        "AI",
-        "파트너십·제휴",
-        "클라우드"
-      ]
-    },
-    {
       "company": "컴투스",
       "category": "디지털 금융",
       "title": "컴투스 '도원암귀', 일본 양대 앱마켓 인기 순위 3위 기록",
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1GaHdqdDhqMS1BQndHU2UxNUpZajNLNEtKR29JOV9iOW5rSjZnNUJCcmNvQzhCUXJBNWNzUVNaUjI3UGRBMUJwRE5hQ29VMVpKZElGZjBzdXIxZi1k?oc=5",
       "source": "뉴스핌",
       "pubDate": "Thu, 17 Dec 2026 07:30:00 GMT",
-      "keywords": []
-    },
-    {
-      "company": "네이버파이낸셜",
-      "category": "디지털 금융",
-      "title": "공정위, 16일 전원회의에서도 네이버+두나무 최종 판단 없어",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBleDg1LUVRSElfMjZGbjNMbXJ6akRoNzlVUnpJMmF2MUltZlN4WGNjN1pDNG9CallMWHNZWnZmM0RUX1h3dEloajVyQ09MM0xyY0YzME02UEE?oc=5",
-      "source": "블록미디어",
-      "pubDate": "Thu, 17 Dec 2026 07:21:47 GMT",
       "keywords": []
     },
     {
@@ -1478,6 +1486,15 @@
       ]
     },
     {
+      "company": "고팍스",
+      "category": "디지털 금융",
+      "title": "“저 업계는 원래 저런가?” 불안한 고팍스, 동종업계 낙인 유발자로?",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBiZWhmM3dtSU1XOWwwbGw1cHFRaU1PWGV3SGZxaE9NNDY1Z1dvOHNTTnJQTXJJOXVSeGlFODhiTGhEV0ZNeDd6MFl1UVZzWlhDQmFrb0tyT2xGazFDLWJPU0dZWENZTFB6Zi1TZA?oc=5",
+      "source": "ER 이코노믹리뷰",
+      "pubDate": "Thu, 17 Dec 2026 06:48:50 GMT",
+      "keywords": []
+    },
+    {
       "company": "NHN",
       "category": "IT 서비스",
       "title": "[AI픽] NHN, 전직원에 클로드 제공…'에이전틱 데이' 열어",
@@ -1486,18 +1503,6 @@
       "pubDate": "Thu, 17 Dec 2026 06:47:31 GMT",
       "keywords": [
         "AI"
-      ]
-    },
-    {
-      "company": "네이버클라우드",
-      "category": "IT 서비스",
-      "title": "네이버클라우드, 대표 직속 ‘AI 팩토리’ 조직 신설",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1wbkxQNUpYcmpaa1hzeDF5cWhFZElEZjRVV3d2TUpVMEhkcTkxZjBZWFBJa0pnZWFEd0xWV3Z6TmI4YTNBTnFJdGFLQWRjZ2R6aXVacmM5S3B0SV9EeUc4WXdYa2Y?oc=5",
-      "source": "서울경제TV",
-      "pubDate": "Thu, 17 Dec 2026 06:20:03 GMT",
-      "keywords": [
-        "AI",
-        "클라우드"
       ]
     },
     {
@@ -1512,19 +1517,6 @@
       ]
     },
     {
-      "company": "네이버클라우드",
-      "category": "IT 서비스",
-      "title": "네이버클라우드 'AI 팩토리' 중심 조직개편…내년 수익화 전략",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE05dzZycm5Va1JtaGZqMDY3OVBFbGVubjBxQWJaY1FTY3A5bURLX0lUcng4N3ZheVNteldvS3hjQ3p1WkFXQ1VsTzE1R08wR29qWHlFN3A3YVFjUmvSAWBBVV95cUxPNzREaW1mWnJRUFZjZEJObThDSkZSWTc1T0FtSkdvb1A2aEFFNjh4ZzFjaGFNR2RSMDNPendheDNITHFVS1hyTzZ2U2VmU044ZDc0RThndGdxSk9OWXAteVY?oc=5",
-      "source": "연합뉴스",
-      "pubDate": "Thu, 17 Dec 2026 05:47:13 GMT",
-      "keywords": [
-        "AI",
-        "클라우드",
-        "채용·조직"
-      ]
-    },
-    {
       "company": "빗썸코리아",
       "category": "디지털 금융",
       "title": "[단독] 빗썸, 개인정보위 과징금 2억 1000만 원 취소 소송…집행정지는 기각",
@@ -1532,44 +1524,6 @@
       "source": "비즈한국",
       "pubDate": "Thu, 17 Dec 2026 05:45:48 GMT",
       "keywords": []
-    },
-    {
-      "company": "네이버클라우드",
-      "category": "IT 서비스",
-      "title": "네이버클라우드, 국가AI전략위에 '민군협력 AIDC' 제안",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdzI5dWJMUE80NC1tVEFpWnlIQldTNDNqYV9tY01hQnhUMHVVUm1FNUY4Q3JneTRpRld0NVYzU1djcjlBNUxrS3h3VkpYbUthN2pxN3E4bE92cGJYLVBNTmFRZV9lTkh5RmV4MjJ3clczbkVzdmpDZk9RUHdvZFRDbg?oc=5",
-      "source": "이데일리",
-      "pubDate": "Thu, 17 Dec 2026 04:45:14 GMT",
-      "keywords": [
-        "AI",
-        "파트너십·제휴",
-        "클라우드"
-      ]
-    },
-    {
-      "company": "네이버클라우드",
-      "category": "IT 서비스",
-      "title": "네이버클라우드, '각 세종' 찾은 AI전략위에 '민군협력 AIDC' 소개",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5yelA3N2hxV2E1VDlGLUo5aktLbl9TRUxuU3VDanBXLWN4QUY4QnZEanpsYm4ySk4yZUZfeEp5aVFBWmZBbTM3QmNwSkVuakhqSnFVcnFxYVhmdTI3cm4yUVpLTkFFWUHSAWxBVV95cUxQaXgxcmRqeFVJUk8wQ2s0ZGVoeC1PYnlNM2tRdjFSZ1BGR0pYeUJXY3ppLXpKUzZpQU5mNDV4ek5EYWZFQTliTThvQzh3X1RjX1lLbXhUamZFUGZWRkY4eTZfTFJla0x2T0pLN2I?oc=5",
-      "source": "머니투데이",
-      "pubDate": "Thu, 17 Dec 2026 04:40:41 GMT",
-      "keywords": [
-        "AI",
-        "파트너십·제휴",
-        "클라우드"
-      ]
-    },
-    {
-      "company": "네이버클라우드",
-      "category": "IT 서비스",
-      "title": "\"군은 통제·민간은 운영”…네이버클라우드, 국방 AI 인프라 모델로 ‘각 세종’ 소개",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBwUWtZaW14dkhaYmQxTmVBNlZhNHRhYTdJaXpnNWlSUWNWaGpCcHpFTVlaT29KaGpPUUtQUGRoamwxVHlUTTh0NE9wR0I0b2xlLXFCRWp6S1J0eUdXV0d3T3k0SGVMVmFwUnc?oc=5",
-      "source": "AI타임스",
-      "pubDate": "Thu, 17 Dec 2026 04:34:39 GMT",
-      "keywords": [
-        "AI",
-        "클라우드"
-      ]
     },
     {
       "company": "삼성SDS",
@@ -1602,6 +1556,19 @@
       "keywords": []
     },
     {
+      "company": "삼성SDS",
+      "category": "IT 서비스",
+      "title": "현대차그룹, 삼성 출신 AI·보안 전문가 영입…232명 임원인사",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1kQ1VGWHVUTnQ3dFhSQXBiUm50NmFvWk9XTGNfbFA4bnJWQzFEeTR3ZmMtZ1pqRF8wU2xnV09PSThFdXRqbmc4UXctS0t4cDI5N3dRQ3pn?oc=5",
+      "source": "지디넷코리아",
+      "pubDate": "Thu, 17 Dec 2026 01:24:28 GMT",
+      "keywords": [
+        "AI",
+        "보안·해킹",
+        "채용·조직"
+      ]
+    },
+    {
       "company": "네이버파이낸셜",
       "category": "디지털 금융",
       "title": "하나증권 \"네이버 목표주가 하향, 네이버파이낸셜과 두나무 합병 지연 반영\"",
@@ -1620,24 +1587,15 @@
       "keywords": []
     },
     {
-      "company": "더존비즈온",
-      "category": "IT 서비스",
-      "title": "더존비즈온, AI 빨리 쓰는 것보다 믿고 쓰는 게 먼저다…경영진 포럼에서 법률과 업무를 한자리에서 짚는다",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaHk4RGlpNlRyTEdKaWpYck1zVE9iS1VRaVJlRnFucEQzaDM0QXU0aDRjUHBQVURveE1PMzh1S1BOU0FGRlhMWVBUWDU2bDNtcC05c0NENFJtZlNETnM2ZHVPLTNlaHBoRjFuQWxXZ0JnNGlkTFd6RWFqM2JqMDhRUWt4Qnh1RzJ6LUHSAY8BQVVfeXFMTml5MHFNNEtrVHZYSkFudnNacXJRTThBbmVZRnNlS25WSkVpQV9oVl9fRGtCX0w3WHB3QjhPVXc5bkx0eW5TaWxVR05GOU5oc2VHRmhYZi1lMmI0cHI1VmhEQWxrR0N3N094UTlJbk5CMWdKMk91MUhfOXRHbGlqOFRFR05CdlJCTU90ZzVxM1k?oc=5",
-      "source": "테크수다",
-      "pubDate": "Wed, 16 Dec 2026 13:55:43 GMT",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
       "company": "컴투스",
       "category": "디지털 금융",
-      "title": "컴투스홀딩스, MMORPG 신작 ‘아스발드: 잔영’ 사전예약 시작",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1KVVgwM3lTR2NjUnJqRkw3QVd1bGxNSkxDN3M0RUZyX3lsN01nMGVPd0MwUFYwc0J0N2kyUWNLZlJaa2pHZEpCZGtSMmd1MjQ?oc=5",
-      "source": "바이라인네트워크",
-      "pubDate": "Wed, 16 Dec 2026 12:15:39 GMT",
-      "keywords": []
+      "title": "[게임 NOW] 컴투스·카카오게임즈·크래프톤·엔씨·그라비티·데브시스터즈·스마일게이트·넷마블",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZUV9jRVYyNnRXeWFTSzNUQ0hBdW9EdVlwTE5Ga051R01FSmU3RDAzaUpqTDhhcFNuaWtZY2lOX0NGUnk0QnZHem5uYmVrWU1tWjRMUjNGVHBJWndHOWxJaXdOMFlQdlQ3TUd1N0hmRnY?oc=5",
+      "source": "위키리크스한국",
+      "pubDate": "Wed, 16 Dec 2026 09:47:22 GMT",
+      "keywords": [
+        "게임"
+      ]
     },
     {
       "company": "고팍스",
@@ -1705,6 +1663,17 @@
       ]
     },
     {
+      "company": "더존비즈온",
+      "category": "IT 서비스",
+      "title": "더존비즈온, AX 리더십 포럼 개최…AI 거버넌스·업무 혁신 해법 제시",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBxWlU0U1J0amZJbDc1ODlZVnNIUVllaXNjRnBtQS1XSmdFOHpNTmlnSnlPMGNENHFjLTBONms3MnBoNC0zSDdTQmMzVFRvUlRuZFE5dDA0X2FpUXp2eTlv?oc=5",
+      "source": "한국세정신문",
+      "pubDate": "Wed, 16 Dec 2026 06:44:32 GMT",
+      "keywords": [
+        "AI"
+      ]
+    },
+    {
       "company": "코인원",
       "category": "디지털 금융",
       "title": "'투자 유치·점유율 확대·DAXA 리더십' 코인원 업계 존재감↑",
@@ -1765,41 +1734,10 @@
     {
       "company": "더존비즈온",
       "category": "IT 서비스",
-      "title": "[테크 NOW] 더존비즈온ㆍ지란지교소프트",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1uU3ZEMEN6ZUd4cEFkbUwzbWJhRFQ5M0s0Z1NNOFlfM1E0NjRtOWZSQUtIYWpVNEFfSmZOSlF4M2ZteHpRYXZraVp2X3ZPMUZTZGoxb21OaDV6VXFVNTZTTHhmb25wbms1clU4MkRHNUpkdWs?oc=5",
-      "source": "대한경제",
-      "pubDate": "Wed, 16 Dec 2026 03:29:56 GMT",
-      "keywords": []
-    },
-    {
-      "company": "두나무",
-      "category": "디지털 금융",
-      "title": "두나무 “현재까지 비트코인에 대한 실질적 위협 확인 안 돼”",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1iS1Bja3BWaXNWREVZdFM2a1N0X0ZIOHA1SGN4V0ZlcGZrQ2FpV2dRNzA4SW1CRWZrSmFvTmlDbW0yMkpXcFJIZENwVjBidnJkQWFWUWtSU2N0QkFGVm5VMDFpY0hWTmNF?oc=5",
-      "source": "테크월드",
-      "pubDate": "Wed, 16 Dec 2026 03:00:00 GMT",
-      "keywords": [
-        "디지털자산"
-      ]
-    },
-    {
-      "company": "더존비즈온",
-      "category": "IT 서비스",
       "title": "더존비즈온, AX 리더십 포럼 개최…AI 거버넌스·업무 혁신 해법 제시",
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9LeXp6N0FZY0t1cmtOeHNEX3lpckZ3S0ZFSnZhOENvclhRUHZ5akxhWWc0NUhkZWN6Y2t3RWpxUFc0SDFxcXhPZm1LTGdVUDlvNlFveWVB?oc=5",
       "source": "지디넷코리아",
       "pubDate": "Wed, 16 Dec 2026 02:45:50 GMT",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "company": "더존비즈온",
-      "category": "IT 서비스",
-      "title": "더존비즈온, 17일 AX 리더십 포럼 개최...AI 안전 등 2가지 주제 초점",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE94QUJVbFczX0NZc3pva0IzSkdxUHZVcEJTTlJBQnBodm5OMnEyV2hFa0kxM0JLWHpxUTV1X2hjN0ltX3RITEttNlBsMmNuTU9ISjVPSEtuUVB6YXBJWUtCNkZtRU1ELUpGU1lIdzA5T09JalU?oc=5",
-      "source": "디지털투데이",
-      "pubDate": "Wed, 16 Dec 2026 02:35:17 GMT",
       "keywords": [
         "AI"
       ]
@@ -1818,10 +1756,10 @@
     {
       "company": "빗썸코리아",
       "category": "디지털 금융",
-      "title": "빗썸, 2345억원 규모 휴면 자산 주인 찾아준다",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAzYXdGU19WT1lZSHI2VlZSclZGMVM2cmdQeWxaQjMtUlNNYXFUVXF3M25vd2g5eUtERnREUjJRSGhvM1ZWNUttaEJISVV5b1dDU0t4UzA3SWpRczZRTzdjSFdxZF85bkZPLXdLZEdydUVmQQ?oc=5",
-      "source": "인더스트리뉴스",
-      "pubDate": "Wed, 16 Dec 2026 02:04:07 GMT",
+      "title": "빗썸, 2345억원 규모 휴면 자산 찾기 캠페인…고객 367만명 대상",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBUVXFIVlkxYTRLbTROUnNnVlhvX29wcDVRRU43M1BOV3gxT1lXb2stS0ppR3A0Vm9EenAtYWNSVWJNN19kVU1ETEFEUkZxRzdvTWFuMDJVQk5HQQ?oc=5",
+      "source": "한국경제",
+      "pubDate": "Wed, 16 Dec 2026 02:17:01 GMT",
       "keywords": []
     },
     {
@@ -1845,6 +1783,17 @@
       ]
     },
     {
+      "company": "컴투스",
+      "category": "디지털 금융",
+      "title": "“크리스마스에도 사냥” 컴투스, 제우스:오만의신 특별 던전 공개",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBtbkdwV3JwRFVkOUVSa1RVXy0xaHVfUkJ0WGVLZzZmal9rVkMyd0g3dUFQV0xXOUEwaVlnMzREODlJcnBkQnkyQXF2UUN3Q1c4TVNSUHlOcFEyeEFBTGVFUVFmTWN2RGd4UEhLUw?oc=5",
+      "source": "ER 이코노믹리뷰",
+      "pubDate": "Wed, 16 Dec 2026 01:42:57 GMT",
+      "keywords": [
+        "신제품·출시"
+      ]
+    },
+    {
       "company": "빗썸코리아",
       "category": "디지털 금융",
       "title": "“코인 2345억 찾아가세요”…빗썸 캠페인 실시",
@@ -1853,6 +1802,17 @@
       "pubDate": "Wed, 16 Dec 2026 00:10:17 GMT",
       "keywords": [
         "디지털자산"
+      ]
+    },
+    {
+      "company": "SK AX",
+      "category": "IT 서비스",
+      "title": "삼성SDS·LG CNS·SK AX·메가존, 앤스로픽 AI '클로드' 판매 나서",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE04SHlNTFRmWXdJbjk5UTFvTTNDam8tclFWU1hpcEZZeW1Md1FZbk1WOHZOWnU5Tk9fNlBneTFQaGwxcVhTRkFDM2VReWEzTVdLcTRPeHNHUDNwSXZyZmJSNUtpMXphSkk2QmJkZi1sRm3SAXRBVV95cUxPeEk1Y19yZHlJcVJCQlNacmVoaVJmdGIxSTY0YXUwWmI4OFF5cDVEV202WFVBcEdYQWhlY3htTkp1UnVZbzBhaHNCMjVKN1B4Z0x5T2hXZ1o2S1IwMW83NGlMWENDYWUzQnFEUkxsY3JPbmNibg?oc=5",
+      "source": "주간한국",
+      "pubDate": "Tue, 15 Dec 2026 08:46:54 GMT",
+      "keywords": [
+        "AI"
       ]
     },
     {
@@ -1867,6 +1827,27 @@
       ]
     },
     {
+      "company": "컴투스",
+      "category": "디지털 금융",
+      "title": "컴투스, '도원암귀 크림슨 인페르노' 일본 선출시…글로벌 시장 순차 공략",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9fQlJyVmU2UjNrMWZjejJPdHI3bnptdHVQeVc0cm1JNVJoVTd3MS1jS05YMkxCMWttM3I2MDloM2JjUktnQ1Vvb050MlZKd1NpWFFQdkhn?oc=5",
+      "source": "지디넷코리아",
+      "pubDate": "Tue, 15 Dec 2026 08:03:01 GMT",
+      "keywords": [
+        "신제품·출시",
+        "글로벌·해외"
+      ]
+    },
+    {
+      "company": "삼성SDS",
+      "category": "IT 서비스",
+      "title": "삼성SDS·LG CNS, CES 출격…RX 역량 알린다",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA3QmFJLS05Ym9NeGFmQ3hHVDRqc3FwSGEzWkJfeDlfQlJ3MkxfMGJ0YXZ5TXB4c2FOTVlDR2toYVREZXluQzN2aGZhQlV5U1phakJXd0RUYmJzMjBKbldDVjU3R0ZUNmY5S0E?oc=5",
+      "source": "비즈워치",
+      "pubDate": "Tue, 15 Dec 2026 07:08:02 GMT",
+      "keywords": []
+    },
+    {
       "company": "SK AX",
       "category": "IT 서비스",
       "title": "SK AX, 앤트로픽 '클로드' 판매…기업용 AI 사업 확대",
@@ -1875,17 +1856,6 @@
       "pubDate": "Tue, 15 Dec 2026 05:39:19 GMT",
       "keywords": [
         "AI"
-      ]
-    },
-    {
-      "company": "컴투스",
-      "category": "디지털 금융",
-      "title": "컴투스, 신작 '도원암귀 크림슨 인페르노' 일본 출시... 현지 시장 공략 본격화",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1EZVpCOUhQeTZLNXQyb2UxZ1piNHd4REpoTmxuQzRGcWw1TTlOanN5bThSck9WZTVCX01DNld4RmF0VWxTMHNoYTdWeWpKdw?oc=5",
-      "source": "전자신문",
-      "pubDate": "Tue, 15 Dec 2026 05:30:23 GMT",
-      "keywords": [
-        "신제품·출시"
       ]
     },
     {
@@ -1906,17 +1876,6 @@
       "pubDate": "Tue, 15 Dec 2026 05:06:23 GMT",
       "keywords": [
         "신제품·출시"
-      ]
-    },
-    {
-      "company": "고팍스",
-      "category": "디지털 금융",
-      "title": "해킹 협박에 멈춘 고팍스, 한 달여 만에 정상화 절차",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBBVVBIT00yMFBXb0gxWDR0aXhocmZhVDJXZUNCZkVfZmRHcmtteDk3VS1NTERKeklfOXdQZ204NU03bExlNXZiMjFVeE9WUXpNZ3pJdw?oc=5",
-      "source": "이투데이",
-      "pubDate": "Tue, 15 Dec 2026 02:36:00 GMT",
-      "keywords": [
-        "보안·해킹"
       ]
     },
     {
@@ -1946,17 +1905,6 @@
     {
       "company": "SK AX",
       "category": "IT 서비스",
-      "title": "SK AX, 앤트로픽과 맞손…‘클로드’로 기업 AI 혁신 이끈다",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5WNFJKWmxDSEQxa1BJdDNFN3NDckRWUFZhRDhvLWJHZ2k4TDNtU2ROWnE2U3BUdGg4UktsUG1ENEs4NUZVMjdoU09hdE9OSXhPX0txRTJmV2tJa0FNTE9nNk1sb2RiYXBwb2VZ0gFvQVVfeXFMTzFZVHFGQnNobUZVMTdqS1pXTEhpejhhdXhGWFB4eDFNcE1WMGRzY2drd3VtS2JaNVBvQUxFdWUzbGRENkpxOGhaYXB5RDFzX3M3Z3RaOGxvQjlvXzlSblhqUTR3SjA1UnZlODBQcVFv?oc=5",
-      "source": "투데이신문",
-      "pubDate": "Tue, 15 Dec 2026 01:00:47 GMT",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "company": "SK AX",
-      "category": "IT 서비스",
       "title": "SK AX, 클로드 공식 리셀러 참여… AX 사업 속도",
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE01UzNYSFlyUl9pWUdnSTRYZ2diYk9ndGZZQUg4RjBnTkZMZFZPc01qcjZiY2tJMEZlejZCMlVhVG9qZXk1TE9WM3RUcmtlR3M0bFHSAVNBVV95cUxNbGVoRzRVak0xRjlJNFZTdzZFMUtUMVF1MjY1cFltWDFzVmdDbWZFWGM3cmRaWDRITmpYRGZ1N2hEYllEWmZSR3hOTkdwb0Jfc1dNVQ?oc=5",
       "source": "서울경제",
@@ -1973,35 +1921,12 @@
       "keywords": []
     },
     {
-      "company": "네이버파이낸셜",
-      "category": "디지털 금융",
-      "title": "네이버파이낸셜·두나무 결합 1년째 표류…규제·주주 반발 변수에 2조원대 투자금 묶여",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBfbHBkMW1GMHJneVpYWDhqSnNCbUZoZGNWTWZLOTBZWGhxalV6R0lTLVduS19iZ3YwZ0xjOU1Cd19GWXM5WmVwNndNRUdnN3M3SkdMZXlRMW5MakU1Y0RnNnhKNWk?oc=5",
-      "source": "https://www.ppss.kr/",
-      "pubDate": "Mon, 14 Dec 2026 23:59:30 GMT",
-      "keywords": [
-        "투자·인수",
-        "규제·정책"
-      ]
-    },
-    {
       "company": "SK AX",
       "category": "IT 서비스",
       "title": "SK AX, 앤트로픽 ‘클로드’ 공식 리셀러 참여…‘AI 네이티브 기업’ 전환 앞당긴다",
       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ROVN6UWd1QVlNT2Q0M2lYT0VYUUUxc08tY1ZaRVR6cERPcU1WRGV6V1J3am51cHJnQ1VfQThmamxzaG1ScWRxSGl4VHhyTDdkcXZ0OHVPOWxmU3RDNmc?oc=5",
       "source": "동아비즈니스리뷰",
       "pubDate": "Mon, 14 Dec 2026 21:26:44 GMT",
-      "keywords": [
-        "AI"
-      ]
-    },
-    {
-      "company": "SK AX",
-      "category": "IT 서비스",
-      "title": "앤트로픽, 삼성SDS·LG CNS·SK AX 손잡고 韓 기업용 AI 시장 공략",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOeUxrTHRJSVpBZ3RvTF9Ea0FLTlZJOTVkc3VBN3kxNVZyVEhwaXQxYXd3Mkk0T0xEQjJFQjhWZFp1X3dJcndoSUNuQ2dLRDZ0ZE1iSGRIMW1mZ08ydlRhX1llOXE3cng4eHhjN1dmTFEzWG5Xa3pkUDJjVmVuT1Zaam9B0gGWAUFVX3lxTE52Vnk2MWxGWWpScFk5R2JoQk5COERidDY0d0hKbmwzTDBPQi13ODZxd0NhWmE5LTJDdDA0M2ZrT0pmY19vQVNqSFVLajhiWThmME1UN0VvRHJJdWlPSkVXZVh4dmdLcE4tTTdzREhEc1hhN2tlRlRFOGZtd1N2Qmt4aFVTdVNEcC1ReERSRUZRcHU1b0tadw?oc=5",
-      "source": "Chosunbiz",
-      "pubDate": "Mon, 14 Dec 2026 21:00:00 GMT",
       "keywords": [
         "AI"
       ]
@@ -2018,7 +1943,29 @@
       ]
     },
     {
+      "company": "네이버파이낸셜",
+      "category": "디지털 금융",
+      "title": "네이버파이낸셜·두나무 주식교환 1년째 표류…투자자 회수 일정도 지연",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5fdGJodGEzLTJzVjNlQkY1c2FDTEFkLXQyV3NwY09UMTJRV0xvdWZkT3dZTUZCVGpXZUxYdVNKTVVjT0M5bjJCOWU0TE96cHVNcjc1YzNHNXBlLUsybS05RmZ3TDhLQWMxMXdsWQ?oc=5",
+      "source": "메디컬투데이",
+      "pubDate": "Mon, 14 Dec 2026 04:36:00 GMT",
+      "keywords": [
+        "투자·인수"
+      ]
+    },
+    {
       "company": "두나무",
+      "category": "디지털 금융",
+      "title": "네이버·두나무 결합 1년 표류…투자자만 묶였다",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRzhqVXdSaG5td0ZaVzlqX2VHZ3Jxb1hZdXNvLTB3Qi1McDJrSk53VUpZSVo4SzdwR1BSM1l5ZTFvZkx4NGUtR09Bc2VkTXFTLVJoMUItaWhUNEk1UlhUdGR3ZGpMUEl1bmtIeWhKbGpRTWo0c202cktKT0pqR3JIcmthUVNpMjJJUU4w?oc=5",
+      "source": "조선일보",
+      "pubDate": "Mon, 14 Dec 2026 01:59:07 GMT",
+      "keywords": [
+        "투자·인수"
+      ]
+    },
+    {
+      "company": "네이버파이낸셜",
       "category": "디지털 금융",
       "title": "네이버·두나무 결합 1년 표류…투자자만 묶였다",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRzhqVXdSaG5td0ZaVzlqX2VHZ3Jxb1hZdXNvLTB3Qi1McDJrSk53VUpZSVo4SzdwR1BSM1l5ZTFvZkx4NGUtR09Bc2VkTXFTLVJoMUItaWhUNEk1UlhUdGR3ZGpMUEl1bmtIeWhKbGpRTWo0c202cktKT0pqR3JIcmthUVNpMjJJUU4w?oc=5",
@@ -2073,12 +2020,43 @@
       ]
     },
     {
+      "company": "LG CNS",
+      "category": "IT 서비스",
+      "title": "LG CNS, 클라우드PC 침해에 업무 제동…인프라 역량 시험대",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54OU1LQllFMEhBOV9qakhickl1VVVuSnJVQ0d5TzJaaVJMUTR6blVtSkZTQloyU2JSR1ZlWEJhZVRMa3ZPRzRjT29GOGRYU3BCeWdiMGZUNEsyUnNPSVlVUkdXNzFzWlNQc015U3pITdIBc0FVX3lxTE9iRTJ6emJiUXFqaGZzT2cyMWxCQ3k0Wl9EUURpelJHNFBmTmFmM29JaWtnYlN1dHlMLTBoMmN3NUxjMHZQS0lMbnNvVlJnOXhpRElMSzNVYWswbzdYNTFXM19DUWQyRTFQNFdsUDlCM0FtN2s?oc=5",
+      "source": "데일리한국",
+      "pubDate": "Fri, 11 Dec 2026 06:13:44 GMT",
+      "keywords": [
+        "클라우드"
+      ]
+    },
+    {
+      "company": "LG CNS",
+      "category": "IT 서비스",
+      "title": "\"LG CNS, 해킹이 IT작업 수요 깨워…목표가↑\"-대신",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5TMUNhSEFhY2ZDdXFFTTFfcVUzNkFOUEIzbDNGT1hYa1BBeGxXQUdZSXFVTWpPU1JOUlg5S1FnbW12aUF0dXRjSkR2V09JVk1QX0FORzNpbWhuZERxYkVHUDNPNVhPRmRG0gFuQVVfeXFMTk1oWW13UkJNdHNhUWx1dV9xS09nSFpONDFobG16VXdNclBrc1lBdlZDbFZKTFV4dkFlamhrVHEwVEwyckE5NjZmN3FmUFQ1NkREaUZyel9SZ3ZIbmdUQTRSM1M3RUhnVmV2SnVmVkE?oc=5",
+      "source": "머니투데이",
+      "pubDate": "Thu, 10 Dec 2026 08:00:00 GMT",
+      "keywords": [
+        "보안·해킹"
+      ]
+    },
+    {
       "company": "삼성SDS",
       "category": "IT 서비스",
       "title": "\"삼성전자 살 때 같이 좀 살걸\"…11거래일 연속 오른 '이 종목'[이주의 관.종]",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1FZjc4V2Q0U010RVZRa0VJNzdWVkNVTGI0VjRrTnJQSGVwLTdRR0RJQ1o5MGJaQU44ZmtIajVZWFNrMkpJbUp6cEhQcXNmRzFZVklIRFlJR0J4YTdwYnFvWA?oc=5",
       "source": "아시아경제",
       "pubDate": "Wed, 09 Dec 2026 08:00:00 GMT",
+      "keywords": []
+    },
+    {
+      "company": "LG CNS",
+      "category": "IT 서비스",
+      "title": "\"LG CNS, 금융권 AX 수주에 GPU 사업까지…목표가 유지\" [클릭 e종목]",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9lUzNOSXlYMjZmdkpCLWdJamVDUGcyNG5LRW1ORm9zODB4ZldBSUxKQW02cnBMQ0F6S1Z4WDVkcjB4bEk1Njk5WVZrS1I5YUdpSW5TWjNVeF9FbFlkendDdg?oc=5",
+      "source": "아시아경제",
+      "pubDate": "Tue, 08 Dec 2026 08:00:00 GMT",
       "keywords": []
     },
     {
@@ -2111,6 +2089,30 @@
     {
       "company": "NHN",
       "category": "IT 서비스",
+      "title": "NHN페이코서 고객 570만 명 정보 유출‥금감원 현장조사 착수",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1yb1AxTWF5clNOZ1NONTJFSG5pVFZUVW9KMUpMUGZ6bGRGZFN6Nk1GMF9ZTTJ2dEU3ZTFvZXMzUG4ydEU2VGF5RlUyN2xFSVhQeE5fVFdoOWhOSUxtSHJxWjZ1NEwzTEpTNHRNSVBseERzelcy0gF0QVVfeXFMTkdVRlBkY2pNNVhCMlFvczh0ck5ZVFJUQm9Cd2JoZXpMZnhkMllPZTZVVFk4ZGhLSWtfYURTT3RyQmFZUENDdFFIa1BXOTA2MVFJQks4ZkVsMXRIOXRmZmNNNVJmRXlIV250VERfaEpudThfSHg?oc=5",
+      "source": "MBC 뉴스",
+      "pubDate": "Tue, 08 Dec 2026 08:00:00 GMT",
+      "keywords": [
+        "보안·해킹",
+        "결제·페이"
+      ]
+    },
+    {
+      "company": "NHN",
+      "category": "IT 서비스",
+      "title": "페이코에 일본 계열사까지…NHN, 한 달 새 5곳서 보안 사고",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBHZGx3MG81VXdQR2txcjcxUDNnZ08tcXRadExPaFVXZzBXRU9JZkJ3bDM3QnVhdkNVUkJOV0hkaWUyWXRfakk3THZZeC0tdWZISUxfNlZLRkl0OGVOMl9OMVVzN25IRXh4RWc?oc=5",
+      "source": "경북도민일보",
+      "pubDate": "Tue, 08 Dec 2026 05:26:59 GMT",
+      "keywords": [
+        "보안·해킹",
+        "결제·페이"
+      ]
+    },
+    {
+      "company": "NHN",
+      "category": "IT 서비스",
       "title": "NHN클라우드 광주 데이터센터 해킹…\"개인정보 유출은 미확인\"",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5fY3d1bUdHLUd1Qm5mMmprSm5NbmszM0JWR0lIMHlQTUI4TGhxRmRsZXo1a0tYaGo2YVRnbG1HMnhSM0ZwNHQ0OVItMkhua1dXNmhJeFdoZFprTm_SAWBBVV95cUxOSml2Yjl2N0s4NnVGZmdWblludm93VjVKelVlUTVhbGw1SkxtbVl4RmpvMDNpOWVHMUVJeFpRWXNrNG1RVmNYQkpjMEcyRkZncjdqVDlQdFRqeXhucEJ1T2U?oc=5",
       "source": "연합뉴스",
@@ -2120,15 +2122,6 @@
         "데이터센터",
         "보안·해킹"
       ]
-    },
-    {
-      "company": "두나무",
-      "category": "디지털 금융",
-      "title": "세 차례 밀린 네이버-두나무 결합…결국 무산 가능성 커졌다",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZi1JNEdTWF9JNElMTDJJNnJHOXNBUS1TNWxlZEFnUnVBaHYzTHpTS2lxdlB4dW5BVUM3cUJFMEdsNlBLckducEs3ZzRjWUpfR2kzdGxjSlZRLVBkNnduZGJoa3VhaWx1V1ZMT2lvNWZ2Q2JSTndrOE04Wm5TVDFMdnV3cw?oc=5",
-      "source": "인베스트조선",
-      "pubDate": "Mon, 07 Dec 2026 08:00:00 GMT",
-      "keywords": []
     },
     {
       "company": "고팍스",
@@ -2173,6 +2166,17 @@
       "keywords": [
         "AI",
         "채용·조직"
+      ]
+    },
+    {
+      "company": "SK AX",
+      "category": "IT 서비스",
+      "title": "SK AX, 제조 AI·고객사 AX 전담조직 신설…현장 중심 사업 강화",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pbmJBMHhsRzczUUFDUWxxeHB4VGdocXZwT1A1MG9WUWF6ZHIybXV1TmN5LURqLVFoV1RuWFNvRjk3YjRxa1Y5TjBmOWc5NXBVV2REMjJn?oc=5",
+      "source": "지디넷코리아",
+      "pubDate": "Thu, 03 Dec 2026 08:00:00 GMT",
+      "keywords": [
+        "AI"
       ]
     },
     {
@@ -2240,14 +2244,14 @@
       ]
     },
     {
-      "company": "삼성SDS",
-      "category": "IT 서비스",
-      "title": "[IB토마토]삼성SDS, 투자용 CB 운영자금으로…현금 4조 두고 빚부터",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9mRXlSWFRxSDFLUlFtY0YwYklnblQtVEtfSVN6cm1UVXlfNlFoRmt3NGh5dy1zTTdzbDFxUFBsUGZlMm0teGZRMG42YkhLSmh3MWFKYUU5T3VyNTVfYzhWMw?oc=5",
-      "source": "뉴스토마토",
-      "pubDate": "Tue, 01 Dec 2026 08:00:00 GMT",
+      "company": "네이버파이낸셜",
+      "category": "디지털 금융",
+      "title": "네이버파이낸셜·신한銀, 원화 코인 사업 머리 맞댄다",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1RX05aMDhMbzZDSWV4eDNUMTNsUXhBdHRCUTRwR3A0LXJoblJzdWZibWdqQl9nQ3oxSnhGTzE3XzlxNE1xSWFLMmxqZ1ZxSU9ucmfSAVNBVV95cUxPczNFZERwWEp6bzZ1bjRaNzk5WVl0eWRPOUlQVzNZNG94UUdEWmc1Smc1MzJzUzVORGNVbmo5Tl9haDFQNEJ2ay1nd0ZmVVVPaExZYw?oc=5",
+      "source": "서울경제",
+      "pubDate": "Tue, 24 Nov 2026 08:00:00 GMT",
       "keywords": [
-        "투자·인수"
+        "디지털자산"
       ]
     },
     {
@@ -2380,6 +2384,15 @@
     {
       "company": "코빗",
       "category": "디지털 금융",
+      "title": "수수료 없애도 점유율 '잠깐 1%'…미래에셋이 품은 코빗 '거래 절벽'",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9XdEdicUV6Rmx3elFkc1ViMTY1VlBDWU5WQ2RGQjdsWUhwbHBoSjNyaHBkb21LaG90WkhaZENuYzNPLUtJZ3JzN05rQmlqbGJLX1VwdnFHcWVma28xZFZPMU9aWDZtZw?oc=5",
+      "source": "뉴스1",
+      "pubDate": "Tue, 25 Aug 2026 07:00:00 GMT",
+      "keywords": []
+    },
+    {
+      "company": "코빗",
+      "category": "디지털 금융",
       "title": "코빗, '디지털엑스'로 사명 변경…서비스 이름은 그대로",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wa3NmWUwxY1g3Zi1TRWcxN19ycWhXamp5TjBTSDhnSVNnS2xtaFVxWnowRnhnTERoM0JJLUdMSVY2TDZMUWI1dHVLQmY1TWpoWEpRNTMzNjVxZlnSAWBBVV95cUxNTnJka2RTVnlDXzU0WE5XcFlnV0tMY1dKTjJ3NWlqX25jdTA2ZGV1am9sR3k4cExIT0FDNzdXZUlDR1VzTzJSZUJHUURlZ2M3MHJEUGREc0FLckZOUW1LbTY?oc=5",
       "source": "연합뉴스",
@@ -2392,15 +2405,6 @@
       "title": "미래에셋 품에 안긴 코빗, ‘디지털엑스’로 공식 새 출발",
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0zQ2xQTUVjVEhJVDJ2UmZfRHI2T1czQ0c1R2MyTXlob2xlVUltTmxGcEd5SjZhMGFWVjhJcGo2Qm9CLXhRMllJMUtKTVZMTFY2R0E?oc=5",
       "source": "매일경제 마켓",
-      "pubDate": "Tue, 11 Aug 2026 07:00:00 GMT",
-      "keywords": []
-    },
-    {
-      "company": "코빗",
-      "category": "디지털 금융",
-      "title": "코빗, ’디지털엑스’로 사명 변경…거래소 서비스명은 유지",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0zLTMyQ0huZEwxenlXMTNHNGl0T2t5c3ltOGs0VVNGUktLM2lhLVRrS0Z1eEh3dmNxWW9KMUN4NzI4Nm1hZVVFMXR3d1E1NGNxQWJGV3FmQkNXZFlFU0VIclJEVFVwV3M?oc=5",
-      "source": "연합뉴스TV",
       "pubDate": "Tue, 11 Aug 2026 07:00:00 GMT",
       "keywords": []
     },
